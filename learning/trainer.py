@@ -22,6 +22,8 @@ from episode import ProofSearchEpisode
 from search import SearcherAgent, SearcherResults, run_search_on_batch, load_search_model
 from policy import ContrastivePolicy, RandomPolicy
 from tactics import induce_tactics, rewrite_episode_using_tactics
+import json, time  # INSTRUMENTATION
+import repro_instrument as RI  # INSTRUMENTATION
 
 
 logger = logging.getLogger(__name__)
@@ -31,11 +33,17 @@ MAX_NODES_LIMIT = 50000
 
 
 def spawn_searcher(rank, iteration, domain, tactics, max_nodes, max_depth,
-                   epsilon, model_type, model_path, seeds, device):
+                   epsilon, model_type, model_path, seeds, device, torch_seed=None):
+    # REPRODUCIBILITY: torch's default generator is randomly seeded in every new
+    # (spawned) process, so RandomPolicy (iteration 0) and any torch randomness in
+    # searchers differed between runs. Seed it when the trainer has a seed.
+    if torch_seed is not None:
+        torch.manual_seed(torch_seed)
     out_path = (f'rollouts/it{iteration}/searcher{rank}.pt'
                 if rank is not None
                 else None)
 
+    _t0 = time.time()  # INSTRUMENTATION
     m = load_search_model(model_type, model_path, device=device)
 
     if out_path is not None and os.path.exists(out_path):
@@ -58,6 +66,17 @@ def spawn_searcher(rank, iteration, domain, tactics, max_nodes, max_depth,
 
         with open(out_path, 'wb') as f:
             pickle.dump(episodes, f)
+
+        # INSTRUMENTATION: per-searcher timing and resources.
+        with open(out_path + '.timing.json', 'w') as f:
+            json.dump({'iteration': iteration, 'rank': rank, 'device': str(device),
+                       'seconds': time.time() - _t0,
+                       'attempted': len(episodes.episodes),
+                       'solved': episodes.successes(),
+                       'seeds': list(seeds),
+                       'maxrss_mb': RI.maxrss_mb(),
+                       'cuda_peak_mb': (RI.cuda_peak_mb(torch.device(device))
+                                        if str(device) != 'cpu' else None)}, f)
 
     return episodes
 
@@ -148,6 +167,19 @@ class TrainerAgent:
         return self.train_domains[min(curriculum_steps,
                                       len(self.train_domains) - 1)]
 
+    def _training_seeds(self, seeds, it: int, j: int):
+        # REPRODUCIBILITY: the original draws `random.choices(seeds, k=batch_size)` from
+        # the global RNG, which domain.generate_derivation() reseeds on every problem and
+        # evaluation/training consume, so two runs (e.g. with/without tactic induction)
+        # see different training problems after iteration 0. When `seed` is set we draw
+        # from the same distribution (uniform, with replacement) using a dedicated RNG
+        # keyed by (seed, iteration, searcher), so matched runs get identical problems
+        # and the schedule survives checkpoint restoration.
+        if self.config.get('seed') is None:
+            return random.choices(seeds, k=self.batch_size)
+        rng = random.Random(f'{self.config.seed}-{it}-{j}')
+        return rng.choices(seeds, k=self.batch_size)
+
     def _get_searcher_device(self, searcher_index: int):
         if 'gpus' in self.config:
             # COMPAT: with a single GPU (e.g. gpus=[0], as in the README), the original
@@ -158,14 +190,21 @@ class TrainerAgent:
         return 'cpu'
 
     def learn(self, seeds, eval_seeds):
+        # INSTRUMENTATION/REPRODUCIBILITY: optional global seed (not in the original
+        # code, where the initial model and iteration-0 training seeds were unseeded).
+        if self.config.get('seed') is not None:
+            RI.seed_everything(self.config.seed)
         m, iteration, last_checkpoint, episodes, tactics, ep_it = self.start()
         max_nodes = self.max_nodes
         curriculum_steps = 0
         last_train_success_rate = 0
 
         for it in range(iteration, self.config.iterations):
+            _ckpt_for_eval = last_checkpoint  # INSTRUMENTATION: model evaluated at this iteration
             with ProcessPoolExecutor() as executor:
                 logger.info("### Iteration %d ###", it)
+                _T = {'iteration': it, 't_start': time.time()}  # INSTRUMENTATION
+                _eval = {}
 
                 if ep_it >= it:
                     logger.info('Loaded dumped episodes for this iteration.')
@@ -189,13 +228,16 @@ class TrainerAgent:
                             'epsilon': self.epsilon,
                             'model_type': self.model_type,
                             'model_path': last_checkpoint,
-                            'seeds': random.choices(seeds, k=self.batch_size),
+                            'seeds': self._training_seeds(seeds, it, j),
                             'device': self._get_searcher_device(j),
+                            'torch_seed': (None if self.config.get('seed') is None
+                                           else self.config.seed * 1000003 + it * 1000 + j),
                         }
                         logging.info('Searcher parameters: %s', str(params))
                         self.searcher_futures.append(executor.submit(spawn_searcher,
                                                                      **params))
                     # Evaluate the current agent.
+                    _T['t_eval_start'] = time.time()
                     logger.info('Evaluating...')
                     success_rate = {}
 
@@ -215,6 +257,9 @@ class TrainerAgent:
 
                             wandb.log({f'success_rate_{d}': eval_results.success_rate()})
                             success_rate[d] = eval_results.success_rate()
+                            _eval[d] = {'solved': eval_results.successes(),
+                                        'attempted': len(eval_results.episodes)}
+                    _T['t_eval_end'] = time.time()
 
                     existing_episodes = len(episodes)
 
@@ -235,17 +280,23 @@ class TrainerAgent:
 
                         episodes.extend(result_i.episodes)
 
+                    _T['t_search_end'] = time.time()  # includes rewriting with existing tactics
+                    _T['new_episodes'] = len(episodes) - existing_episodes
+                    _T['new_successes'] = sum(e.success for e in episodes[existing_episodes:])
+
                     # Index of the first episode to use for training.
                     start_index = (0 if self.accumulate else existing_episodes)
 
                     # Induce tactics from new episodes.
                     if self.config.get('induce_tactics'):
                         for _ in range(self.config.n_tactics):
+                            _ti = time.time()
                             proposals = induce_tactics(episodes[start_index:],
                                                        self.config.n_tactics,
                                                        self.config.min_tactic_score,
                                                        tactics,
                                                        self.config.get('induce_loops'))
+                            _T.setdefault('induce_calls_seconds', []).append(time.time() - _ti)
                             if proposals:
                                 # Take the top proposal, incorporate it and repeat.
                                 new_tactic = (proposals[0]
@@ -260,12 +311,14 @@ class TrainerAgent:
                             else:
                                 break
 
+                        _T['t_induce_end'] = time.time()
                         logging.info('Recomputing negatives after tactic induction...')
                         for e in episodes:
                             if e.success:
                                 d = make_domain(e.domain, tactics)
                                 e.recompute_negatives(d)
                         logging.info('Done.')
+                        _T['t_negatives_end'] = time.time()
 
                     self.searcher_futures = []
 
@@ -303,11 +356,39 @@ class TrainerAgent:
                 logger.info('Training model on %d episodes (%d successful)',
                             len(episodes) - start_index,
                             sum(1 for e in episodes[start_index:] if e.success))
+                _T['t_fit_start'] = time.time()
+                RI.pop_losses()
+                if torch.cuda.is_available():
+                    torch.cuda.reset_peak_memory_stats()
                 m.fit(episodes[start_index:])
+                _T['t_fit_end'] = time.time()
                 last_checkpoint = os.path.join(os.getcwd(), f'{it}.pt')
 
                 torch.save(m, last_checkpoint)
                 logger.info('Wrote %s', last_checkpoint)
+
+                # INSTRUMENTATION: one metrics record per iteration.
+                _losses = RI.pop_losses()
+                with open(f'losses-{it}.json', 'w') as f:
+                    json.dump(_losses, f)
+                _T.update({
+                    't_end': time.time(),
+                    'eval': _eval,
+                    'eval_model_checkpoint': (os.path.basename(_ckpt_for_eval)
+                                              if _ckpt_for_eval else 'random-init'),
+                    'n_tactics': len(tactics),
+                    'tactics': [t.name for t in tactics],
+                    'train_episodes': len(episodes) - start_index,
+                    'train_successful': sum(1 for e in episodes[start_index:] if e.success),
+                    'gradient_steps': len(_losses),
+                    'loss_mean': (sum(_losses) / len(_losses)) if _losses else None,
+                    'loss_first100': (sum(_losses[:100]) / len(_losses[:100])) if _losses else None,
+                    'loss_last100': (sum(_losses[-100:]) / len(_losses[-100:])) if _losses else None,
+                    'loss_finite': all(map(lambda x: x == x and abs(x) != float('inf'), _losses)),
+                    'trainer_maxrss_mb': RI.maxrss_mb(),
+                    'trainer_cuda_peak_fit_mb': RI.cuda_peak_mb(),
+                })
+                RI.record(_T)
 
 
 @hydra.main(version_base="1.2", config_path="config", config_name="trainer")
@@ -316,6 +397,7 @@ def main(cfg: DictConfig):
 
     if cfg.task == 'train':
         setup_wandb(cfg)
+        RI.install_wandb_tap()  # INSTRUMENTATION
 
         seeds = range(*cfg.train_interval)
         eval_seeds = range(*cfg.eval_interval)
