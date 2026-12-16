@@ -1,0 +1,63 @@
+{
+ "seed": 1,
+ "problem": "(= (* x 1) 8)",
+ "goal": "(= x ?)",
+ "actions": [
+  "*1_id",
+  "(= (* x 1) x)",
+  "rewrite",
+  "(= x 8)"
+ ],
+ "replay": [
+  {
+   "arrow_choice": "*1_id",
+   "n_legal_arrows": 10
+  },
+  {
+   "arrow": "*1_id",
+   "result": "(= (* x 1) x)",
+   "arguments": [
+    "equation@type@1"
+   ],
+   "n_legal_outcomes": 1
+  },
+  {
+   "arrow_choice": "rewrite",
+   "n_legal_arrows": 10
+  },
+  {
+   "arrow": "rewrite",
+   "result": "(= x 8)",
+   "arguments": [
+    "!step0",
+    "equation@type@1"
+   ],
+   "n_legal_outcomes": 4
+  }
+ ],
+ "initial_arrows": [
+  "eval",
+  "rewrite",
+  "*_comm",
+  "*1_id",
+  "/1_id",
+  "*0_null",
+  "*/_assoc_l",
+  "*/_assoc_r",
+  "mul_eq",
+  "div_eq"
+ ],
+ "initial_outcome_counts": {
+  "eval": 0,
+  "rewrite": 1,
+  "*_comm": 1,
+  "*1_id": 1,
+  "/1_id": 0,
+  "*0_null": 0,
+  "*/_assoc_l": 0,
+  "*/_assoc_r": 0,
+  "mul_eq": 4,
+  "div_eq": 4
+ },
+ "formatted_final_state": "G:(= x ?)\n(= (* x 1) 8)\n*1_id:-(= (* x 1) x)\nrewrite:-(= x 8)"
+}

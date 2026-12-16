@@ -1,0 +1,44 @@
+diff --git a/learning/curriculum.py b/learning/curriculum.py
+index 600f379..546f797 100644
+--- a/learning/curriculum.py
++++ b/learning/curriculum.py
+@@ -120,15 +120,21 @@ def reconstruct_curriculum(cfg: DictConfig):
+     for deps in sorted_ep_deps:
+         induced_curriculum.extend(episodes_by_ep_deps[deps])
+ 
++    # FIX: the released map covered only the first 3 sections; the released trainer
++    # config trains on all 5 (paper Table 1 order).
+     khan_academy_order = {
+         'subst-eval': 0,
+         'comb-like': 1,
+         'one-step-add-eq': 2,
++        'one-step-mul-eq': 3,
++        'two-step-eq': 4,
+     }
+ 
+     khan_academy_name = ['Substituting and Evaluating Expressions',
+                          'Combining Like Terms',
+-                         'One-Step Addition and Subtraction Equations']
++                         'One-Step Addition and Subtraction Equations',
++                         'One-Step Multiplication and Division Equations',
++                         'Two-Step Equations']
+ 
+     n_induced_sections = max(layers.values()) + 1
+ 
+@@ -229,10 +235,12 @@ def compute_tactics_dependencies(tactics: list[Tactic]) -> dict[str, set[str]]:
+     for t in tactics:
+         deps_t = {t.name}
+         for s in t.steps:
+-            arrow = s.arrow
+-            if arrow in names:
+-                deps_t.add(arrow)
+-                deps_t.update(deps.get(arrow, []))
++            # FIX: Step stores a tuple `arrows` (the old pickled field `arrow` is
++            # converted by Step.__setstate__); `s.arrow` raised AttributeError.
++            for arrow in s.arrows:
++                if arrow in names:
++                    deps_t.add(arrow)
++                    deps_t.update(deps.get(arrow, []))
+         deps[t.name] = deps_t
+ 
+     return deps

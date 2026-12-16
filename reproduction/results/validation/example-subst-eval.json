@@ -1,0 +1,76 @@
+{
+ "seed": 33,
+ "problem": "(= x (/ (/ -1 2) -2))",
+ "goal": "(= x ?)",
+ "actions": [
+  "eval",
+  "(= (/ -1 2) -1/2)",
+  "rewrite",
+  "(= x (/ -1/2 -2))",
+  "eval",
+  "(= (/ -1/2 -2) 1/4)",
+  "rewrite",
+  "(= x 1/4)"
+ ],
+ "replay": [
+  {
+   "arrow_choice": "eval",
+   "n_legal_arrows": 2
+  },
+  {
+   "arrow": "eval",
+   "result": "(= (/ -1 2) -1/2)",
+   "arguments": [
+    "equation@type@2@1"
+   ],
+   "n_legal_outcomes": 1
+  },
+  {
+   "arrow_choice": "rewrite",
+   "n_legal_arrows": 2
+  },
+  {
+   "arrow": "rewrite",
+   "result": "(= x (/ -1/2 -2))",
+   "arguments": [
+    "!step0",
+    "equation@type@2@1"
+   ],
+   "n_legal_outcomes": 3
+  },
+  {
+   "arrow_choice": "eval",
+   "n_legal_arrows": 2
+  },
+  {
+   "arrow": "eval",
+   "result": "(= (/ -1/2 -2) 1/4)",
+   "arguments": [
+    "!step1@type@2"
+   ],
+   "n_legal_outcomes": 3
+  },
+  {
+   "arrow_choice": "rewrite",
+   "n_legal_arrows": 2
+  },
+  {
+   "arrow": "rewrite",
+   "result": "(= x 1/4)",
+   "arguments": [
+    "!step2",
+    "!step1@type@2"
+   ],
+   "n_legal_outcomes": 8
+  }
+ ],
+ "initial_arrows": [
+  "eval",
+  "rewrite"
+ ],
+ "initial_outcome_counts": {
+  "eval": 1,
+  "rewrite": 1
+ },
+ "formatted_final_state": "G:(= x ?)\n(= x (/ (/ -1 2) -2))\neval:-(= (/ -1 2) -1/2)\nrewrite:-(= x (/ -1/2 -2))\neval:-(= (/ -1/2 -2) 1/4)\nrewrite:-(= x 1/4)"
+}

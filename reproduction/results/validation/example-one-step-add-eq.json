@@ -1,0 +1,65 @@
+{
+ "seed": 4,
+ "problem": "(= (+ x 0) 2)",
+ "goal": "(= x ?)",
+ "actions": [
+  "+0_id",
+  "(= (+ x 0) x)",
+  "rewrite",
+  "(= x 2)"
+ ],
+ "replay": [
+  {
+   "arrow_choice": "+0_id",
+   "n_legal_arrows": 11
+  },
+  {
+   "arrow": "+0_id",
+   "result": "(= (+ x 0) x)",
+   "arguments": [
+    "equation@type@1"
+   ],
+   "n_legal_outcomes": 1
+  },
+  {
+   "arrow_choice": "rewrite",
+   "n_legal_arrows": 11
+  },
+  {
+   "arrow": "rewrite",
+   "result": "(= x 2)",
+   "arguments": [
+    "!step0",
+    "equation@type@1"
+   ],
+   "n_legal_outcomes": 4
+  }
+ ],
+ "initial_arrows": [
+  "eval",
+  "rewrite",
+  "+_comm",
+  "+0_id",
+  "-0_id",
+  "+_assoc_l",
+  "+_assoc_r",
+  "+-_assoc",
+  "-+_assoc",
+  "add_eq",
+  "sub_eq"
+ ],
+ "initial_outcome_counts": {
+  "eval": 0,
+  "rewrite": 1,
+  "+_comm": 1,
+  "+0_id": 1,
+  "-0_id": 0,
+  "+_assoc_l": 0,
+  "+_assoc_r": 0,
+  "+-_assoc": 0,
+  "-+_assoc": 0,
+  "add_eq": 4,
+  "sub_eq": 4
+ },
+ "formatted_final_state": "G:(= x ?)\n(= (+ x 0) 2)\n+0_id:-(= (+ x 0) x)\nrewrite:-(= x 2)"
+}

@@ -1,0 +1,231 @@
+% Progress video: reproducing "Peano: Learning Formal Mathematical Reasoning"
+% Compile with pdfLaTeX (Overleaf default). All assets are in ./figures (relative paths).
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+
+% ---------- Minimal theme ----------
+\usetheme{default}
+\definecolor{ink}{HTML}{1F2933}
+\definecolor{accent}{HTML}{1D4E89}
+\definecolor{muted}{HTML}{5F6B7A}
+\definecolor{boxbg}{HTML}{F2F4F7}
+\setbeamercolor{normal text}{fg=ink}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{frametitle}{fg=accent}
+\setbeamercolor{title}{fg=accent}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}{\small\textbullet}
+\setbeamertemplate{footline}{%
+  \hfill{\scriptsize\color{muted}\insertframenumber\,/\,\inserttotalframenumber}\hspace*{1.2em}\vspace*{0.6em}}
+\setlength{\parskip}{0.3em}
+
+\newcommand{\paper}[1]{{\color{muted}\small #1}}
+\newcommand{\tagbox}[2]{%
+  \colorbox{boxbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small\textbf{#1}\enspace #2}}}
+
+\title{Reproducing \emph{Peano: Learning Formal Mathematical Reasoning}}
+\subtitle{Progress report \textperiodcentered{} Deep Learning course project}
+\author{\textit{[Your name]}}
+\date{December 2026}
+
+\begin{document}
+
+% ================= 1. Title =================
+\begin{frame}[plain]
+  \titlepage
+  \vfill
+  \centering
+  {\footnotesize\color{muted}
+  Original paper: Gabriel Poesia and Noah D.\ Goodman, \emph{Peano: Learning Formal Mathematical
+  Reasoning}, arXiv:2211.15864.\\
+  Code: \texttt{github.com/gpoesia/peano} (MIT licence). All results in this talk are our own
+  preliminary measurements unless marked ``paper''.\par}
+\end{frame}
+
+% ================= 2. Problem =================
+\begin{frame}{The problem: learning algebra from scratch}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      Can a neural network learn school algebra with \textbf{no human solutions}, where a
+      computer \textbf{checks every step}?
+
+      \medskip
+      Peano knows only basic axioms (commutativity, add to both sides, evaluate
+      arithmetic, rewrite).
+
+      \medskip
+      Five sections, easiest to hardest:
+      \begin{enumerate}\small
+        \item Substituting \& evaluating
+        \item Combining like terms
+        \item One-step $+/-$ equations
+        \item One-step $\times/\div$ equations
+        \item Two-step equations
+      \end{enumerate}
+    \end{column}
+    \begin{column}{0.50\textwidth}
+      \tagbox{Example}{simplify $\;\text{answer} = (x+8)-8$}
+
+      \smallskip
+      {\small A student: one step. Our agent's verified Peano proof:}
+      \smallskip
+
+      {\footnotesize
+      \begin{tabular}{@{}r@{\enspace}l@{\quad}l@{}}
+        1 & \texttt{-+\_assoc} & $(x+8)-8 = x+(8-8)$\\
+        2 & \texttt{eval}      & $8-8 = 0$\\
+        3 & \texttt{rewrite}   & $\text{answer} = x+(8-8)$\\
+        4 & \texttt{rewrite}   & $\text{answer} = x+0$\\
+        5 & \texttt{+0\_id}    & $x+0 = x$\\
+        6 & \texttt{rewrite}   & $\text{answer} = x$
+      \end{tabular}\par}
+
+      \medskip
+      {\small Random search solves a one-step equation with probability
+      $\approx 10^{-12}$} \paper{(paper)}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ================= 3. Existing approach =================
+\begin{frame}{Existing approach: neural search + learned tactics}
+  \centering
+  \begin{tikzpicture}[
+      box/.style={draw=accent, rounded corners=3pt, fill=boxbg, align=center,
+                  text width=2.55cm, minimum height=0.95cm, font=\small},
+      arr/.style={-{Stealth[length=2mm]}, thick, color=muted},
+      lbl/.style={font=\scriptsize, color=muted}]
+    \node[box] (prob) {Problem\\ + all legal steps};
+    \node[box, right=0.55cm of prob] (search) {Beam search\\ guided by GRU};
+    \node[box, right=0.55cm of search] (sol) {Verified\\ solutions};
+    \node[box, right=0.55cm of sol] (upd) {Contrastive\\ update};
+    \node[box, below=0.55cm of sol, text width=3.6cm] (tac) {Tactic induction:\\ repeated patterns $\to$ new actions};
+    \draw[arr] (prob) -- (search);
+    \draw[arr] (search) -- (sol);
+    \draw[arr] (sol) -- (upd);
+    \draw[arr] (sol) -- (tac);
+    \draw[arr] (upd.north) -- ++(0,0.35) -| node[lbl, pos=0.25, above] {better policy} (search.north);
+    \draw[arr] (tac.west) -| node[lbl, pos=0.3, above] {shorter solutions} (search.south);
+  \end{tikzpicture}
+
+  \vspace{0.3em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.52\textwidth}
+      \small A character-level bidirectional GRU $\phi$ reads the proof as text and scores each
+      legal step $a$:\; $s(a) = \phi(a)^{\top}\big(W\phi(\text{state}) + b\big)$
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \small The step taken in a successful proof is the positive; all other legal steps are
+      negatives:
+      \[\mathcal{L} = -\log \frac{e^{s(a^{+})}}{\sum_{a\,\in\,\text{legal}} e^{s(a)}}\]
+    \end{column}
+  \end{columns}
+
+  \vspace{-0.2em}
+  \paper{Paper: without tactics the agent stalls on equations; with tactics it eventually
+  solves all five sections.}
+\end{frame}
+
+% ================= 4. Results =================
+\begin{frame}{Our reproduction: two matched runs}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.58\textwidth}
+      \includegraphics[width=\linewidth]{figures/domain_comparison.png}
+    \end{column}
+    \begin{column}{0.39\textwidth}
+      \small
+      \textbf{R1}: bare agent\\
+      \textbf{R2}: + tactic induction\\[0.2em]
+      {\color{muted}Same initial weights, same training problems, released hyper-parameters.}
+
+      \medskip
+      After \textbf{3 training iterations}, 20 held-out problems per section:
+      \begin{itemize}
+        \item Substitution: \textbf{15/20 vs 20/20}
+        \item Other sections: identical problems solved
+      \end{itemize}
+
+      \medskip
+      {\color{muted}Paired test on substitution: $p = 0.06$, not significant.}
+    \end{column}
+  \end{columns}
+
+  \vfill
+  \tagbox{Preliminary:}{our measurements, 3 of 50 planned iterations, one seed. Not the paper's results.}
+\end{frame}
+
+% ================= 5. Tactics =================
+\begin{frame}{What tactic induction discovered}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.50\textwidth}
+      \includegraphics[width=\linewidth]{figures/learning_curves_first_two.png}
+
+      {\scriptsize\color{muted} Held-out success vs.\ training iterations. Blue: R1 (bare),
+      orange: R2 (+ tactics); shaded: 95\% interval (n = 20).\par}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \small
+      Two tactics, found automatically by R2:
+
+      {\footnotesize
+      \begin{tabular}{@{}l@{\enspace}l@{}}
+        \texttt{tactic000} & = \texttt{eval}; \texttt{rewrite}\\
+        \texttt{tactic001} & = \texttt{tactic000}; \texttt{tactic000}
+      \end{tabular}\par}
+
+      \medskip
+      Example proof:\\[0.2em]
+      {\footnotesize
+      \begin{tabular}{@{}l@{\enspace}l@{}}
+                          & $x = (8\cdot -1)\cdot(2\cdot 3)$\\
+        \texttt{tactic001} & $x = -8\cdot 6$\\
+        \texttt{tactic000} & $x = -48$
+      \end{tabular}\par}
+      {\scriptsize\color{muted} 6 primitive steps $\to$ 2 tactic calls (next checkpoint)\par}
+
+      \medskip
+      Training problems solved (same 750):\\
+      \textbf{R1 153 \enspace vs \enspace R2 188}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ================= 6. Future plan =================
+\begin{frame}{Next steps and proposed contributions}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.40\textwidth}
+      \textbf{Finish the reproduction}
+      \begin{itemize}\small
+        \item Continue both runs on a cloud GPU
+        \item Larger evaluation, more seeds
+        \item Curriculum reconstruction and second-generation agent
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.56\textwidth}
+      \textbf{Proposed contributions}
+      \begin{enumerate}\small
+        \item \textbf{Faster tactic search:} compare only step sequences with the same
+              signature (only 13\% of pairs can generalize)
+        \item \textbf{Compute-aware tactics:} weigh compression against branching and
+              execution cost
+        \item \textbf{Multi-positive contrastive loss} (if feasible): accept several correct
+              next steps
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+
+  \vfill
+  {\scriptsize\color{muted}
+  Reference: G.\ Poesia and N.\ D.\ Goodman. \emph{Peano: Learning Formal Mathematical Reasoning}.
+  arXiv:2211.15864. Code: \texttt{github.com/gpoesia/peano}.\par}
+\end{frame}
+
+\end{document}

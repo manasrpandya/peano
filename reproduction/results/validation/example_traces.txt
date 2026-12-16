@@ -1,0 +1,47 @@
+=== subst-eval (seed 33) ===
+Problem: (= x (/ (/ -1 2) -2))    Goal: (= x ?)
+Legal arrows at start: ['eval', 'rewrite']
+  step 1: apply eval       args=['equation@type@2@1']  =>  (= (/ -1 2) -1/2)   (1 legal outcomes)
+  step 2: apply rewrite    args=['!step0', 'equation@type@2@1']  =>  (= x (/ -1/2 -2))   (3 legal outcomes)
+  step 3: apply eval       args=['!step1@type@2']  =>  (= (/ -1/2 -2) 1/4)   (3 legal outcomes)
+  step 4: apply rewrite    args=['!step2', '!step1@type@2']  =>  (= x 1/4)   (8 legal outcomes)
+Final formatted state seen by the policy:
+G:(= x ?)
+(= x (/ (/ -1 2) -2))
+eval:-(= (/ -1 2) -1/2)
+rewrite:-(= x (/ -1/2 -2))
+eval:-(= (/ -1/2 -2) 1/4)
+rewrite:-(= x 1/4)
+
+=== comb-like (seed 2) ===
+Problem: (= answer (+ (- x -2) 0))    Goal: (= x ?)
+Legal arrows at start: ['eval', 'rewrite', '+_comm', '+_assoc_l', '+_assoc_r', '*_comm', '*/_assoc_l', '*/_assoc_r', '*1_id', '/1_id', '+0_id', '-0_id', '+-_assoc', '-+_assoc']
+  step 1: apply +0_id      args=['equation@type@2']  =>  (= (+ (- x -2) 0) (- x -2))   (1 legal outcomes)
+  step 2: apply rewrite    args=['!step0', 'equation@type@2']  =>  (= answer (- x -2))   (3 legal outcomes)
+Final formatted state seen by the policy:
+G:(= x ?)
+(= answer (+ (- x -2) 0))
++0_id:-(= (+ (- x -2) 0) (- x -2))
+rewrite:-(= answer (- x -2))
+
+=== one-step-add-eq (seed 4) ===
+Problem: (= (+ x 0) 2)    Goal: (= x ?)
+Legal arrows at start: ['eval', 'rewrite', '+_comm', '+0_id', '-0_id', '+_assoc_l', '+_assoc_r', '+-_assoc', '-+_assoc', 'add_eq', 'sub_eq']
+  step 1: apply +0_id      args=['equation@type@1']  =>  (= (+ x 0) x)   (1 legal outcomes)
+  step 2: apply rewrite    args=['!step0', 'equation@type@1']  =>  (= x 2)   (4 legal outcomes)
+Final formatted state seen by the policy:
+G:(= x ?)
+(= (+ x 0) 2)
++0_id:-(= (+ x 0) x)
+rewrite:-(= x 2)
+
+=== one-step-mul-eq (seed 1) ===
+Problem: (= (* x 1) 8)    Goal: (= x ?)
+Legal arrows at start: ['eval', 'rewrite', '*_comm', '*1_id', '/1_id', '*0_null', '*/_assoc_l', '*/_assoc_r', 'mul_eq', 'div_eq']
+  step 1: apply *1_id      args=['equation@type@1']  =>  (= (* x 1) x)   (1 legal outcomes)
+  step 2: apply rewrite    args=['!step0', 'equation@type@1']  =>  (= x 8)   (4 legal outcomes)
+Final formatted state seen by the policy:
+G:(= x ?)
+(= (* x 1) 8)
+*1_id:-(= (* x 1) x)
+rewrite:-(= x 8)

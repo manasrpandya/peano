@@ -1,0 +1,9 @@
+# tactic000  (first added at iteration 1; 2 steps, 1 parameters)
+tactic000:
+?0 <- eval ?a@*
+?1 <- rewrite ?0, ?a@*
+
+# tactic001  (first added at iteration 2; 2 steps, 1 parameters)
+tactic001:
+?0 <- tactic000 ?a
+?1 <- tactic000 ?0

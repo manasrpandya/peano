@@ -1,0 +1,132 @@
+{
+ "subst-eval": {
+  "attempted": 100,
+  "solved_random_policy": 27,
+  "replay_verified": 27,
+  "seconds": 20.040587902069092,
+  "legal_arrows": [
+   "eval",
+   "rewrite"
+  ],
+  "example_problems": [
+   "(= x (* (* 8 -1) (* 2 3)))",
+   "(= x (+ (+ 8 1) -1))",
+   "(= x (+ -2 1))",
+   "(= x (/ (/ 8 1) -1))",
+   "(= x (/ (/ 0 -1) 1))"
+  ]
+ },
+ "comb-like": {
+  "attempted": 100,
+  "solved_random_policy": 12,
+  "replay_verified": 12,
+  "seconds": 24.395480632781982,
+  "legal_arrows": [
+   "*/_assoc_l",
+   "*/_assoc_r",
+   "*1_id",
+   "*_comm",
+   "+-_assoc",
+   "+0_id",
+   "+_assoc_l",
+   "+_assoc_r",
+   "+_comm",
+   "-+_assoc",
+   "-0_id",
+   "/1_id",
+   "eval",
+   "rewrite"
+  ],
+  "example_problems": [
+   "(= answer (/ (* x 8) 2))",
+   "(= answer (- (+ x 8) -3))",
+   "(= answer (+ (- x -2) 0))",
+   "(= answer (- (+ x 8) 8))",
+   "(= answer (- (+ x 0) 0))"
+  ]
+ },
+ "one-step-add-eq": {
+  "attempted": 100,
+  "solved_random_policy": 18,
+  "replay_verified": 18,
+  "seconds": 20.499982833862305,
+  "legal_arrows": [
+   "+-_assoc",
+   "+0_id",
+   "+_assoc_l",
+   "+_assoc_r",
+   "+_comm",
+   "-+_assoc",
+   "-0_id",
+   "add_eq",
+   "eval",
+   "rewrite",
+   "sub_eq"
+  ],
+  "example_problems": [
+   "(= (- x 8) 2)",
+   "(= (+ x 8) -3)",
+   "(= (+ x -2) 0)",
+   "(= (+ x 8) 2)",
+   "(= (+ x 0) 2)"
+  ]
+ },
+ "one-step-mul-eq": {
+  "attempted": 100,
+  "solved_random_policy": 18,
+  "replay_verified": 18,
+  "seconds": 19.065465688705444,
+  "legal_arrows": [
+   "*/_assoc_l",
+   "*/_assoc_r",
+   "*0_null",
+   "*1_id",
+   "*_comm",
+   "/1_id",
+   "div_eq",
+   "eval",
+   "mul_eq",
+   "rewrite"
+  ],
+  "example_problems": [
+   "(= (/ x -1) 8)",
+   "(= (* x 1) 8)",
+   "(= (* x 1) -2)",
+   "(= (* x 1) 8)",
+   "(= (* x -1) 0)"
+  ]
+ },
+ "two-step-eq": {
+  "attempted": 100,
+  "solved_random_policy": 0,
+  "replay_verified": 0,
+  "seconds": 25.947927713394165,
+  "legal_arrows": [
+   "*/_assoc_l",
+   "*/_assoc_r",
+   "*1_id",
+   "*_comm",
+   "+-_assoc",
+   "+0_id",
+   "+_assoc_l",
+   "+_assoc_r",
+   "+_comm",
+   "-+_assoc",
+   "-0_id",
+   "/1_id",
+   "add_eq",
+   "div_eq",
+   "eval",
+   "mul_eq",
+   "rewrite",
+   "sub_eq"
+  ],
+  "example_problems": [
+   "(= (- (* x 8) 2) 4)",
+   "(= (+ (/ x 8) -3) -2)",
+   "(= (+ (* x -2) 0) -10)",
+   "(= (+ (/ x 8) 2) 0)",
+   "(= (- (* x 0) 2) -4)"
+  ]
+ }
+}

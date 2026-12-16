@@ -1,0 +1,56 @@
+{
+ "run": "reproduction/runs/pilot_R2",
+ "iteration": 2,
+ "episodes": 750,
+ "successful": 188,
+ "solution_steps_mean": 1.8882978723404256,
+ "slices_total": 140,
+ "slices_used": 140,
+ "pairwise_seconds": 0.026284217834472656,
+ "pairwise_calls": 9730,
+ "pairwise_nonnull_lggs": 1308,
+ "grouped_seconds": 0.01967906951904297,
+ "grouped_calls": 1308,
+ "n_signature_groups": 15,
+ "largest_group": 38,
+ "fraction_pairs_that_can_generalize": 0.13442959917780062,
+ "same_unique_lgg_set": true,
+ "unique_lggs": 15,
+ "occurrence_count_seconds_per_lgg": 0.0002971490224202474,
+ "execution": {
+  "eval": {
+   "mean_ms": 0.017096996307373047,
+   "mean_branching": 0.25,
+   "n": 100
+  },
+  "rewrite": {
+   "mean_ms": 0.019886493682861328,
+   "mean_branching": 1,
+   "n": 100
+  },
+  "tactic000": {
+   "mean_ms": 0.05918741226196289,
+   "mean_branching": 0.25,
+   "n": 100
+  },
+  "tactic001": {
+   "mean_ms": 0.2219676971435547,
+   "mean_branching": 0.15,
+   "n": 100
+  }
+ },
+ "tactics": [
+  {
+   "name": "tactic000",
+   "steps": 2,
+   "params": 1,
+   "text": "tactic000:\n?0 <- eval ?a@*\n?1 <- rewrite ?0, ?a@*"
+  },
+  {
+   "name": "tactic001",
+   "steps": 2,
+   "params": 1,
+   "text": "tactic001:\n?0 <- tactic000 ?a\n?1 <- tactic000 ?0"
+  }
+ ]
+}

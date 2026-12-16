@@ -1,0 +1,71 @@
+{
+ "seed": 2,
+ "problem": "(= answer (+ (- x -2) 0))",
+ "goal": "(= x ?)",
+ "actions": [
+  "+0_id",
+  "(= (+ (- x -2) 0) (- x -2))",
+  "rewrite",
+  "(= answer (- x -2))"
+ ],
+ "replay": [
+  {
+   "arrow_choice": "+0_id",
+   "n_legal_arrows": 14
+  },
+  {
+   "arrow": "+0_id",
+   "result": "(= (+ (- x -2) 0) (- x -2))",
+   "arguments": [
+    "equation@type@2"
+   ],
+   "n_legal_outcomes": 1
+  },
+  {
+   "arrow_choice": "rewrite",
+   "n_legal_arrows": 14
+  },
+  {
+   "arrow": "rewrite",
+   "result": "(= answer (- x -2))",
+   "arguments": [
+    "!step0",
+    "equation@type@2"
+   ],
+   "n_legal_outcomes": 3
+  }
+ ],
+ "initial_arrows": [
+  "eval",
+  "rewrite",
+  "+_comm",
+  "+_assoc_l",
+  "+_assoc_r",
+  "*_comm",
+  "*/_assoc_l",
+  "*/_assoc_r",
+  "*1_id",
+  "/1_id",
+  "+0_id",
+  "-0_id",
+  "+-_assoc",
+  "-+_assoc"
+ ],
+ "initial_outcome_counts": {
+  "eval": 0,
+  "rewrite": 1,
+  "+_comm": 1,
+  "+_assoc_l": 0,
+  "+_assoc_r": 0,
+  "*_comm": 0,
+  "*/_assoc_l": 0,
+  "*/_assoc_r": 0,
+  "*1_id": 0,
+  "/1_id": 0,
+  "+0_id": 1,
+  "-0_id": 0,
+  "+-_assoc": 1,
+  "-+_assoc": 0
+ },
+ "formatted_final_state": "G:(= x ?)\n(= answer (+ (- x -2) 0))\n+0_id:-(= (+ (- x -2) 0) (- x -2))\nrewrite:-(= answer (- x -2))"
+}

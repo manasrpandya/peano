@@ -1,0 +1,33 @@
+# Example R2 proofs. The subst-eval proof comes from the evaluation of checkpoint 3.pt (eval-episodes-subst-eval-4.pkl), one step beyond the plotted comparison; the other proofs are from checkpoint 2.pt.
+
+=== Substituting & evaluating (subst-eval) ===
+source: eval-episodes-subst-eval-4.pkl
+problem: (= x (* (* 8 -1) (* 2 3)))
+  1. tactic001  (= x (* -8 6))    [args: equation]
+  2. tactic000  (= x -48)    [args: !step0]
+
+=== Combining like terms (comb-like) ===
+source: eval-episodes-comb-like-3.pkl
+problem: (= answer (- (+ x 8) 8))
+  1. -+_assoc   (= (- (+ x 8) 8) (+ x (- 8 8)))    [args: equation@type@2]
+  2. rewrite    (= answer (+ x (- 8 8)))    [args: !step0, equation@type@2]
+  3. tactic000  (= answer (+ x 0))    [args: !step1]
+  4. +0_id      (= (+ x 0) x)    [args: !step2@type@2]
+  5. rewrite    (= answer x)    [args: !step3, !step2@type@2]
+
+=== One-step +/- equations (one-step-add-eq) ===
+source: eval-episodes-one-step-add-eq-3.pkl
+problem: (= (+ x 0) 2)
+  1. +0_id      (= (+ x 0) x)    [args: equation@type@1]
+  2. rewrite    (= x 2)    [args: !step0, equation@type@1]
+
+=== One-step ×/÷ equations (one-step-mul-eq) ===
+source: eval-episodes-one-step-mul-eq-3.pkl
+problem: (= (* 1 x) -1)
+  1. *_comm     (= (* 1 x) (* x 1))    [args: equation@type@1]
+  2. *1_id      (= (* x 1) x)    [args: !step0@type@2]
+  3. rewrite    (= (* x 1) -1)    [args: !step0, equation@type@1]
+  4. rewrite    (= x -1)    [args: !step1, !step2@type@1]
+
+=== Two-step equations (two-step-eq) ===
+No successful evaluation episode in this domain.

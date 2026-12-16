@@ -127,3 +127,11 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# --- course-project artifacts (large / machine-specific; kept locally, see REPRODUCTION.md) ---
+reproduction/runs/
+reproduction/backups/
+reproduction/cloud/stage/
+learning/outputs/
+results/**/data_cache.pkl
+results/r3_prelim/*.pkl

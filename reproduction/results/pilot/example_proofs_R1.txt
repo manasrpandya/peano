@@ -1,0 +1,34 @@
+=== Substituting & evaluating (subst-eval) ===
+source: eval-episodes-subst-eval-3.pkl
+problem: (= x (+ (+ 8 1) -1))
+  1. eval       (= (+ 8 1) 9)    [args: equation@type@2@1]
+  2. rewrite    (= x (+ 9 -1))    [args: !step0, equation@type@2@1]
+  3. eval       (= (+ 9 -1) 8)    [args: !step1@type@2]
+  4. rewrite    (= x 8)    [args: !step2, !step1@type@2]
+
+=== Combining like terms (comb-like) ===
+source: eval-episodes-comb-like-3.pkl
+problem: (= answer (- (+ x 8) 8))
+  1. -+_assoc   (= (- (+ x 8) 8) (+ x (- 8 8)))    [args: equation@type@2]
+  2. eval       (= (- 8 8) 0)    [args: !step0@type@2@2]
+  3. rewrite    (= answer (+ x (- 8 8)))    [args: !step0, equation@type@2]
+  4. rewrite    (= answer (+ x 0))    [args: !step1, !step2@type@2@2]
+  5. +0_id      (= (+ x 0) x)    [args: !step3@type@2]
+  6. rewrite    (= answer x)    [args: !step4, !step3@type@2]
+
+=== One-step +/- equations (one-step-add-eq) ===
+source: eval-episodes-one-step-add-eq-3.pkl
+problem: (= (+ x 0) 2)
+  1. +0_id      (= (+ x 0) x)    [args: equation@type@1]
+  2. rewrite    (= x 2)    [args: !step0, equation@type@1]
+
+=== One-step ×/÷ equations (one-step-mul-eq) ===
+source: eval-episodes-one-step-mul-eq-3.pkl
+problem: (= (* 1 x) -1)
+  1. *_comm     (= (* 1 x) (* x 1))    [args: equation@type@1]
+  2. *1_id      (= (* x 1) x)    [args: !step0@type@2]
+  3. rewrite    (= (* x 1) -1)    [args: !step0, equation@type@1]
+  4. rewrite    (= x -1)    [args: !step1, !step2@type@1]
+
+=== Two-step equations (two-step-eq) ===
+No successful evaluation episode in this domain.
