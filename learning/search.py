@@ -421,7 +421,7 @@ def load_search_model(model_type, model_path, rerank_top_k=200, device='cpu'):
 
     if model_path is not None:
         device = torch.device(device)
-        m = torch.load(model_path, map_location=device).to(device)
+        m = torch.load(model_path, map_location=device, weights_only=False).to(device)  # COMPAT: torch>=2.6
         m.eval()
 
         if model_type == 'utility':
@@ -439,7 +439,7 @@ def load_search_model(model_type, model_path, rerank_top_k=200, device='cpu'):
 def run_search_with_model(domain, seeds, model_path, device, algorithm, output_path,
                           debug, epsilon=0.0, max_nodes=400, max_depth=20, rerank_top_k=200):
     if model_path is not None:
-        m = torch.load(model_path, map_location=device)
+        m = torch.load(model_path, map_location=device, weights_only=False)  # COMPAT: torch>=2.6
         m.to(device)
         m.eval()
 

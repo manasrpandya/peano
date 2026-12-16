@@ -106,7 +106,10 @@ class TrainerAgent:
             if os.path.exists(episodes_path_i):
                 with open(episodes_path_i, 'rb') as f:
                     episodes = pickle.load(f)
-                episodes_iteration = i
+                # FIX (resume): was `episodes_iteration = i`, which marked episodes
+                # from iteration `it` as belonging to the resumed iteration and made the
+                # trainer skip search+evaluation and retrain on stale episodes.
+                episodes_iteration = it
                 print('Loaded', len(episodes), 'episodes from iteration', it)
                 break
 
@@ -135,7 +138,8 @@ class TrainerAgent:
                 m = RandomPolicy()
         else:
             print('Loading', last_checkpoint)
-            m = torch.load(last_checkpoint, map_location=device)
+            # COMPAT: PyTorch>=2.6 defaults to weights_only=True; checkpoints are full pickled modules.
+            m = torch.load(last_checkpoint, map_location=device, weights_only=False)
 
         m = m.to(device)
         return m, iteration, last_checkpoint, episodes, tactics, episodes_iteration
@@ -146,6 +150,10 @@ class TrainerAgent:
 
     def _get_searcher_device(self, searcher_index: int):
         if 'gpus' in self.config:
+            # COMPAT: with a single GPU (e.g. gpus=[0], as in the README), the original
+            # expression divides by zero. Share the only GPU between trainer and searchers.
+            if len(self.config.gpus) == 1:
+                return self.config.gpus[0]
             return self.config.gpus[:-1][searcher_index % (len(self.config.gpus) - 1)]
         return 'cpu'
 
