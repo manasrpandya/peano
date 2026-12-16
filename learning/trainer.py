@@ -291,11 +291,22 @@ class TrainerAgent:
                     if self.config.get('induce_tactics'):
                         for _ in range(self.config.n_tactics):
                             _ti = time.time()
-                            proposals = induce_tactics(episodes[start_index:],
-                                                       self.config.n_tactics,
-                                                       self.config.min_tactic_score,
-                                                       tactics,
-                                                       self.config.get('induce_loops'))
+                            if self.config.get('induction_impl', 'upstream') == 'exact_dedup':
+                                # RESEARCH (opt-in): exact, order-preserving fast induction;
+                                # identical output to induce_tactics (see tactic_induction_fast.py).
+                                from tactic_induction_fast import induce_tactics_grouped
+                                proposals = induce_tactics_grouped(episodes[start_index:],
+                                                                   self.config.n_tactics,
+                                                                   self.config.min_tactic_score,
+                                                                   tactics,
+                                                                   self.config.get('induce_loops'),
+                                                                   dedup_slices=True)
+                            else:
+                                proposals = induce_tactics(episodes[start_index:],
+                                                           self.config.n_tactics,
+                                                           self.config.min_tactic_score,
+                                                           tactics,
+                                                           self.config.get('induce_loops'))
                             _T.setdefault('induce_calls_seconds', []).append(time.time() - _ti)
                             if proposals:
                                 # Take the top proposal, incorporate it and repeat.
