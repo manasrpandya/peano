@@ -1,0 +1,272 @@
+[
+ {
+  "family": "gen-two-reordered",
+  "seed": 0,
+  "problem": "(= (- 8 (* x 2)) 4)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 39.25110578536987,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 1,
+  "problem": "(= (+ 8 (/ x -3)) -2)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 39.43244433403015,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 2,
+  "problem": "(= (+ -2 (* x 0)) -10)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 39.496840715408325,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 3,
+  "problem": "(= (+ 8 (/ x 2)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 39.98672580718994,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 4,
+  "problem": "(= (- 0 (* x 2)) -4)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 35.86298847198486,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 5,
+  "problem": "(= (- 2 (* x -1)) 12)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 36.745912075042725,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 6,
+  "problem": "(= (- -1 (/ x 3)) 1)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 30.5372793674469,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 7,
+  "problem": "(= (+ 8 (/ x -2)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 42.490936040878296,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 8,
+  "problem": "(= (- 0 (/ x 5)) -9)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 31.929041624069214,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 9,
+  "problem": "(= (- 0 (/ x -1)) -5)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 35.331881046295166,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 10,
+  "problem": "(= (- 6 (/ x 3)) -7)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 32.086637020111084,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 11,
+  "problem": "(= (- 8 (/ x -1)) -2)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 29.335506439208984,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 12,
+  "problem": "(= (- 2 (/ x -3)) 1)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 31.60885787010193,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 13,
+  "problem": "(= (- -3 (* x 3)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 35.55745005607605,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 14,
+  "problem": "(= (+ 7 (/ x 0)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 36.06839919090271,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 15,
+  "problem": "(= (+ -1 (* x 1)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 28.044139862060547,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 16,
+  "problem": "(= (- 0 (/ x -7)) -2)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 29.4210364818573,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 17,
+  "problem": "(= (- 1 (/ x -9)) 3)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 31.36387038230896,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 18,
+  "problem": "(= (+ 0 (/ x 10)) 0)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 35.57217240333557,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 19,
+  "problem": "(= (+ 1 (* x -1)) -2)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 42.70944356918335,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 20,
+  "problem": "(= (- 4 (* x 0)) 1)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 45.761149883270264,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 21,
+  "problem": "(= (- 0 (/ x 0)) 5)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 33.33715796470642,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 22,
+  "problem": "(= (+ 0 (* x -7)) 5)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 34.542391538619995,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 23,
+  "problem": "(= (+ 3 (* x 0)) -3)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 42.2660858631134,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 24,
+  "problem": "(= (+ 6 (* x -3)) -1)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 43.36273241043091,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 25,
+  "problem": "(= (+ 1 (* x 5)) -4)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 50.15341258049011,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 26,
+  "problem": "(= (+ 0 (/ x -9)) 3)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 42.11260008811951,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 27,
+  "problem": "(= (- 6 (/ x -1)) 3)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 37.470306158065796,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 28,
+  "problem": "(= (+ 2 (* x 8)) -1)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 47.63752770423889,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-two-reordered",
+  "seed": 29,
+  "problem": "(= (- -2 (/ x 3)) 9)",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 43.10913443565369,
+  "random_solution_steps": null
+ }
+]

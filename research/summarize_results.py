@@ -157,16 +157,22 @@ if os.path.exists(p):
     md.append(f"\nDevice/time: {rows[0]['device']}, ≈{S.mean(r['fit_seconds'] for r in rows):.0f} s per 2048-step fit.")
 
 # ---------------------------------------------------------------- generalization
-p = os.path.join(R, 'generalization', 'solvability.json')
-if os.path.exists(p):
-    sol = json.load(open(p))
+import glob as _glob
+_sf = sorted(_glob.glob(os.path.join(R, 'generalization', 'solvability*.json')))
+if _sf:
+    sol, _seen = [], set()
+    for f in _sf:
+        for r in json.load(open(f)):
+            if (r['family'], r['seed']) not in _seen:
+                _seen.add((r['family'], r['seed'])); sol.append(r)
     ag = os.path.join(R, 'generalization', 'agents.json')
     ag = json.load(open(ag)) if os.path.exists(ag) else []
     agents = sorted({r['agent'] for r in ag})
     md.append('\n## Generalization benchmark (unseen structures)\n')
-    md.append('| family | example | overlap with seen problems | random policy, 20k nodes ×3 restarts | ' +
-              ' | '.join(f'{a} (1000 nodes)' for a in agents) + ' | solved by nobody |')
-    md.append('|---|---|---|---|' + '---|' * len(agents) + '---|')
+    hdr = ['family', 'example', 'overlap with seen problems', 'random policy, 20k nodes ×3 restarts'] + \
+        [f'{a} (1000 nodes)' for a in agents] + ['solved by nobody']
+    md.append('| ' + ' | '.join(hdr) + ' |')
+    md.append('|' + '---|' * len(hdr))
     for fam in dict.fromkeys(r['family'] for r in sol):
         s = [r for r in sol if r['family'] == fam]
         n = len(s)
@@ -176,8 +182,8 @@ if os.path.exists(p):
             cells.append(f"{sum(r['success'] for r in x)}/{len(x)}")
         solved_any = {r['seed'] for r in s if r['random_large_solved']} | \
             {r['seed'] for r in ag if r['family'] == fam and r['success']}
-        md.append(f"| {fam} | `{s[0]['problem']}` | {sum(r['overlaps_seen'] for r in s)} | "
-                  f"{sum(r['random_large_solved'] for r in s)}/{n} | " + ' | '.join(cells) + f" | {n - len(solved_any)}/{n} |")
+        md.append(f"| {fam} | `{s[0]['problem']}` | {sum(bool(r['overlaps_seen']) for r in s)} | "
+                  f"{sum(r['random_large_solved'] for r in s)}/{n} | " + ''.join(c + ' | ' for c in cells) + f"{n - len(solved_any)}/{n} |")
 
 open(os.path.join(R, 'RESULTS_TABLES.md'), 'w').write('\n'.join(md) + '\n')
 print('\n'.join(md))

@@ -57,3 +57,9 @@ Train (R2): 208 episodes / 623 decisions, 9 of 458 states with >1 positive. Trai
 | single_noaug | R2 | 5 | 56.7 ± 13.0 | 58.2 ± 13.2 | 40.2 ± 17.2 | 95.3 ± 4.3 | 1.263 | -8.1 | 0.23 |
 
 Device/time: cuda, ≈28 s per 2048-step fit.
+
+## Generalization benchmark (unseen structures)
+
+| family | example | overlap with seen problems | random policy, 20k nodes ×3 restarts | solved by nobody |
+|---|---|---|---|---|
+| gen-subst-large | `(= x (* (* 88 -10) (* 20 23)))` | 0 | 22/30 | 8/30 |

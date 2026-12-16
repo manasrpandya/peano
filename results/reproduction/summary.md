@@ -10,9 +10,21 @@ In-loop evaluation at iteration *it* evaluates checkpoint *(it-1).pt* with tacti
 | 1 | 0.pt | 13 / 12 | 3 / 3 | 5 [0] / 5 [0] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
 | 2 | 1.pt | 15 / 20 | 3 / 5 | 5 [0] / 5 [0] | 9 [0] / 8 [0] | 0 [0] / 0 [0] |
 | 3 | 2.pt | 15 / 20 | 12 / 12 | 5 [0] / 5 [0] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
+| 4 | 3.pt | 15 / 20 | 15 / 19 | 5 [0] / 5 [0] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
+| 5 | 4.pt | 15 / 20 | 15 / 20 | 5 [0] / 5 [0] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
+| 6 | 5.pt | 17 / 20 | 20 / 20 | 5 [0] / 11 [6] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
+| 7 | 6.pt | 20 / 20 | 20 / 20 | 5 [0] / 11 [6] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
 
-**pilot_R1**: 4 completed iterations (checkpoints 0..3), 222/1000 training problems solved, 2.5 h of logged iteration time, 0 tactics.
+**pilot_R1**: 8 completed iterations (checkpoints 0..7), 655/2000 training problems solved, 5.1 h of logged iteration time, 0 tactics.
 
-**pilot_R2**: 4 completed iterations (checkpoints 0..3), 272/1000 training problems solved, 2.4 h of logged iteration time, 2 tactics.
+**pilot_R2**: 10 completed iterations (checkpoints 0..9), 910/2250 training problems solved, 5.1 h of logged iteration time, 10 tactics.
   - `tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*`
   - `tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0`
+  - `tactic002: ?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0`
+  - `tactic003: ?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic004: ?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic005: ?0 <- +-_assoc ?a@*; ?1 <- tactic002 ?0, ?a`
+  - `tactic006: ?0 <- tactic001 ?a; ?1 <- tactic000 ?0`
+  - `tactic007: ?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic008: ?0 <- -+_assoc ?a@*; ?1 <- tactic002 ?0, ?a`
+  - `tactic009: ?0 <- tactic002 ?a, ?b; ?1 <- tactic003 ?0`
