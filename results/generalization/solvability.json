@@ -1,0 +1,272 @@
+[
+ {
+  "family": "gen-subst-large",
+  "seed": 0,
+  "problem": "(= x (* (* 88 -10) (* 20 23)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 66.91664552688599,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 1,
+  "problem": "(= x (+ (+ 81 7) -6))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.3373873233795166,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 2,
+  "problem": "(= x (+ -20 1))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.009698152542114258,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 3,
+  "problem": "(= x (/ (/ 89 5) -1))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.22234439849853516,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 4,
+  "problem": "(= x (/ (/ 2 -5) 10))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.29305076599121094,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 5,
+  "problem": "(= x (/ 22 (/ -4 25)))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 17.854412317276,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 6,
+  "problem": "(= x (* -15 -8))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.004774332046508789,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 7,
+  "problem": "(= x (+ 84 (+ 5 -1)))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.1651613712310791,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 8,
+  "problem": "(= x (- (- 4 -11) -20))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.19476580619812012,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 9,
+  "problem": "(= x (- (- 0 -12) (- -14 -1)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 49.10323238372803,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 10,
+  "problem": "(= x (/ 66 -8))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.005896329879760742,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 11,
+  "problem": "(= x (- (- 87 -5) (- -14 -27)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 52.158758878707886,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 12,
+  "problem": "(= x (- (- 23 -3) (- -34 -18)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 50.81367826461792,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 13,
+  "problem": "(= x (- -35 (- -8 1)))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.8657999038696289,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 14,
+  "problem": "(= x (* 77 1))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.005928516387939453,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 15,
+  "problem": "(= x (- (- -15 4) 2))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.15785884857177734,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 16,
+  "problem": "(= x (* 6 (* -16 -6)))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.2812693119049072,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 17,
+  "problem": "(= x (* (* 13 -7) (* -92 -12)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 54.89448833465576,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 18,
+  "problem": "(= x (* (* 3 22) -2))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 1.6246368885040283,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 19,
+  "problem": "(= x (- 11 4))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.00469660758972168,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 20,
+  "problem": "(= x (* (* 44 -2) 4))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.1882948875427246,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 21,
+  "problem": "(= x (* (* -2 -2) -11))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.25626087188720703,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 22,
+  "problem": "(= x (/ (/ -4 15) 11))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.16390132904052734,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 23,
+  "problem": "(= x (* 33 (* 1 8)))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.1595315933227539,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 24,
+  "problem": "(= x (- (- 66 4) (- -38 10)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 55.863598346710205,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 25,
+  "problem": "(= x (* (* 11 9) (* 51 6)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 50.854400396347046,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 26,
+  "problem": "(= x (+ (+ 9 20) -8))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.22388792037963867,
+  "random_solution_steps": 4
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 27,
+  "problem": "(= x (- (- 64 -7) (- -15 -4)))",
+  "overlaps_seen": false,
+  "random_large_solved": false,
+  "seconds": 50.08857178688049,
+  "random_solution_steps": null
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 28,
+  "problem": "(= x (- 22 17))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.006140232086181641,
+  "random_solution_steps": 2
+ },
+ {
+  "family": "gen-subst-large",
+  "seed": 29,
+  "problem": "(= x (* -20 -8))",
+  "overlaps_seen": false,
+  "random_large_solved": true,
+  "seconds": 0.0050165653228759766,
+  "random_solution_steps": 2
+ }
+]

@@ -1,0 +1,207 @@
+{
+ "iterations": [
+  {
+   "run": "pilot_R1",
+   "iteration": 0,
+   "search_eval_s": 759.3423945903778,
+   "induction_s": 0,
+   "induction_calls": 0,
+   "negatives_s": 0.0,
+   "fit_s": 77.59957098960876,
+   "total_s": 836.9647912979126,
+   "induction_share": 0.0,
+   "train_solved": 32,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R1",
+   "iteration": 1,
+   "search_eval_s": 3266.3206725120544,
+   "induction_s": 0,
+   "induction_calls": 0,
+   "negatives_s": 0.0,
+   "fit_s": 27.19508719444275,
+   "total_s": 3293.543953180313,
+   "induction_share": 0.0,
+   "train_solved": 62,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R1",
+   "iteration": 2,
+   "search_eval_s": 2545.012618780136,
+   "induction_s": 0,
+   "induction_calls": 0,
+   "negatives_s": 0.0,
+   "fit_s": 79.13326072692871,
+   "total_s": 2625.8280811309814,
+   "induction_share": 0.0,
+   "train_solved": 59,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R1",
+   "iteration": 3,
+   "search_eval_s": 2126.4102137088776,
+   "induction_s": 0,
+   "induction_calls": 0,
+   "negatives_s": 0.0,
+   "fit_s": 29.03508687019348,
+   "total_s": 2155.5309081077576,
+   "induction_share": 0.0,
+   "train_solved": 69,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R2",
+   "iteration": 0,
+   "search_eval_s": 759.4404127597809,
+   "induction_s": 0.006219148635864258,
+   "induction_calls": 1,
+   "negatives_s": 0.015427589416503906,
+   "fit_s": 77.16499876976013,
+   "total_s": 836.6648101806641,
+   "induction_share": 7.4332618752321306e-06,
+   "train_solved": 32,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R2",
+   "iteration": 1,
+   "search_eval_s": 3345.943738937378,
+   "induction_s": 0.15614080429077148,
+   "induction_calls": 2,
+   "negatives_s": 0.09471368789672852,
+   "fit_s": 72.26007342338562,
+   "total_s": 3418.7615175247192,
+   "induction_share": 4.567174501362174e-05,
+   "train_solved": 64,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R2",
+   "iteration": 2,
+   "search_eval_s": 2172.649405002594,
+   "induction_s": 0.211289644241333,
+   "induction_calls": 2,
+   "negatives_s": 0.12857842445373535,
+   "fit_s": 51.75134754180908,
+   "total_s": 2225.0259540081024,
+   "induction_share": 9.49605301730173e-05,
+   "train_solved": 92,
+   "train_attempted": 250
+  },
+  {
+   "run": "pilot_R2",
+   "iteration": 3,
+   "search_eval_s": 2110.2580938339233,
+   "induction_s": 0.7945616245269775,
+   "induction_calls": 1,
+   "negatives_s": 2.4807374477386475,
+   "fit_s": 52.349156856536865,
+   "total_s": 2165.9369716644287,
+   "induction_share": 0.0003668442964507833,
+   "train_solved": 84,
+   "train_attempted": 250
+  }
+ ],
+ "signature_groups": {
+  "R2-episodes-3": [
+   {
+    "signature": "*1_id ; rewrite",
+    "slices": 48,
+    "unique": 2
+   },
+   {
+    "signature": "/1_id ; rewrite",
+    "slices": 38,
+    "unique": 2
+   },
+   {
+    "signature": "rewrite ; tactic000",
+    "slices": 31,
+    "unique": 1
+   },
+   {
+    "signature": "tactic001 ; tactic000",
+    "slices": 26,
+    "unique": 1
+   },
+   {
+    "signature": "+0_id ; rewrite",
+    "slices": 20,
+    "unique": 2
+   },
+   {
+    "signature": "+-_assoc ; rewrite",
+    "slices": 20,
+    "unique": 1
+   },
+   {
+    "signature": "+-_assoc ; rewrite ; tactic000",
+    "slices": 19,
+    "unique": 1
+   },
+   {
+    "signature": "*_comm ; rewrite",
+    "slices": 12,
+    "unique": 1
+   },
+   {
+    "signature": "-+_assoc ; rewrite",
+    "slices": 11,
+    "unique": 1
+   },
+   {
+    "signature": "-+_assoc ; rewrite ; tactic000",
+    "slices": 11,
+    "unique": 1
+   },
+   {
+    "signature": "+-_assoc ; tactic000",
+    "slices": 4,
+    "unique": 1
+   },
+   {
+    "signature": "-0_id ; rewrite",
+    "slices": 3,
+    "unique": 1
+   },
+   {
+    "signature": "tactic000 ; rewrite",
+    "slices": 3,
+    "unique": 1
+   },
+   {
+    "signature": "-+_assoc ; tactic000",
+    "slices": 3,
+    "unique": 1
+   },
+   {
+    "signature": "eval ; rewrite",
+    "slices": 2,
+    "unique": 2
+   },
+   {
+    "signature": "+-_assoc ; tactic000 ; rewrite",
+    "slices": 2,
+    "unique": 1
+   },
+   {
+    "signature": "*/_assoc_r ; rewrite",
+    "slices": 1,
+    "unique": 1
+   },
+   {
+    "signature": "*/_assoc_r ; rewrite ; tactic000",
+    "slices": 1,
+    "unique": 1
+   },
+   {
+    "signature": "-+_assoc ; tactic000 ; rewrite",
+    "slices": 1,
+    "unique": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,857 @@
+[
+ {
+  "input": "R2-it1-call1",
+  "n_candidates": 7,
+  "n_calibration_states": 150,
+  "existing_tactics": [],
+  "candidates": [
+   {
+    "text": "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 81,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 81.0,
+    "n_states": 150,
+    "mean_prim_calls": 2.453333333333333,
+    "mean_ms": 0.17186136450618505,
+    "fail_rate": 0.4,
+    "mean_outcomes_applicable": 2.3777777777777778,
+    "mean_outcomes": 1.4266666666666667
+   },
+   {
+    "text": "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 82,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 41.0,
+    "n_states": 150,
+    "mean_prim_calls": 2.453333333333333,
+    "mean_ms": 0.2465373914067944,
+    "fail_rate": 0.4,
+    "mean_outcomes_applicable": 2.7333333333333334,
+    "mean_outcomes": 1.64
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 17,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 17.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.3133333333333332,
+    "mean_ms": 0.09102907342215379,
+    "fail_rate": 0.7266666666666667,
+    "mean_outcomes_applicable": 1.146341463414634,
+    "mean_outcomes": 0.31333333333333335
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 17,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 17.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.1733333333333333,
+    "mean_ms": 0.08129647001624107,
+    "fail_rate": 0.8266666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.17333333333333334
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 24,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 12.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.3133333333333332,
+    "mean_ms": 0.11265527146557967,
+    "fail_rate": 0.7266666666666667,
+    "mean_outcomes_applicable": 2.3658536585365852,
+    "mean_outcomes": 0.6466666666666666
+   },
+   {
+    "text": "?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 6,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 6.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.6,
+    "mean_ms": 0.13019689048329988,
+    "fail_rate": 0.6133333333333333,
+    "mean_outcomes_applicable": 1.4655172413793103,
+    "mean_outcomes": 0.5666666666666667
+   },
+   {
+    "text": "?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 2,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 2.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0333333333333334,
+    "mean_ms": 0.06110237135241429,
+    "fail_rate": 0.9666666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.03333333333333333
+   }
+  ],
+  "selection": {
+   "original": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ]
+  }
+ },
+ {
+  "input": "R2-it2-call1",
+  "n_candidates": 15,
+  "n_calibration_states": 150,
+  "existing_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+  ],
+  "candidates": [
+   {
+    "text": "?0 <- tactic000 ?a; ?1 <- tactic000 ?0",
+    "occ": 90,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 90.0,
+    "n_states": 150,
+    "mean_prim_calls": 3.5866666666666664,
+    "mean_ms": 0.30519401499380666,
+    "fail_rate": 0.6533333333333333,
+    "mean_outcomes_applicable": 1.3461538461538463,
+    "mean_outcomes": 0.4666666666666667
+   },
+   {
+    "text": "?0 <- tactic000 ?a; ?1 <- tactic000 ?0; ?2 <- tactic000 ?1",
+    "occ": 15,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 30.0,
+    "n_states": 150,
+    "mean_prim_calls": 4.533333333333333,
+    "mean_ms": 0.37898334364096325,
+    "fail_rate": 0.84,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.16
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 27,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 27.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.2933333333333332,
+    "mean_ms": 0.09535730971644323,
+    "fail_rate": 0.7066666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.29333333333333333
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 23,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 23.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.3066666666666666,
+    "mean_ms": 0.09614393891145785,
+    "fail_rate": 0.72,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.28
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 38,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 19.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.2933333333333332,
+    "mean_ms": 0.11954937595874071,
+    "fail_rate": 0.7066666666666667,
+    "mean_outcomes_applicable": 2.6363636363636362,
+    "mean_outcomes": 0.7733333333333333
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- rewrite ?0, ?a@*; ?2 <- tactic000 ?1",
+    "occ": 7,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 14.0,
+    "n_states": 150,
+    "mean_prim_calls": 1,
+    "mean_ms": 0.05279401782900095,
+    "fail_rate": 1.0,
+    "mean_outcomes_applicable": 0.0,
+    "mean_outcomes": 0
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 25,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 12.5,
+    "n_states": 150,
+    "mean_prim_calls": 1.3066666666666666,
+    "mean_ms": 0.11129562898228566,
+    "fail_rate": 0.72,
+    "mean_outcomes_applicable": 2.142857142857143,
+    "mean_outcomes": 0.6
+   },
+   {
+    "text": "?0 <- -+_assoc ?a@*; ?1 <- rewrite ?0, ?a@*; ?2 <- tactic000 ?1",
+    "occ": 5,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 10.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.06,
+    "mean_ms": 0.0631430372595787,
+    "fail_rate": 0.98,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.02
+   },
+   {
+    "text": "?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 10,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 10.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.7666666666666666,
+    "mean_ms": 0.14620455913245678,
+    "fail_rate": 0.5666666666666667,
+    "mean_outcomes_applicable": 1.7076923076923076,
+    "mean_outcomes": 0.74
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 8,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 8.0,
+    "n_states": 150,
+    "mean_prim_calls": 1,
+    "mean_ms": 0.055480330872039,
+    "fail_rate": 1.0,
+    "mean_outcomes_applicable": 0.0,
+    "mean_outcomes": 0
+   },
+   {
+    "text": "?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0",
+    "occ": 12,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 6.0,
+    "n_states": 150,
+    "mean_prim_calls": 11.246666666666666,
+    "mean_ms": 1.7814040463417768,
+    "fail_rate": 0.4,
+    "mean_outcomes_applicable": 6.688888888888889,
+    "mean_outcomes": 4.013333333333334
+   },
+   {
+    "text": "?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 6,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 6.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.02,
+    "mean_ms": 0.056595636221269764,
+    "fail_rate": 0.98,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.02
+   },
+   {
+    "text": "?0 <- -+_assoc ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 5,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 5.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.02,
+    "mean_ms": 0.05700519463668267,
+    "fail_rate": 0.98,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.02
+   },
+   {
+    "text": "?0 <- -0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 3,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 3.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0333333333333334,
+    "mean_ms": 0.06114520908643802,
+    "fail_rate": 0.9666666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.03333333333333333
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- tactic000 ?0",
+    "occ": 2,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 2.0,
+    "n_states": 150,
+    "mean_prim_calls": 1,
+    "mean_ms": 0.05314239766448736,
+    "fail_rate": 1.0,
+    "mean_outcomes_applicable": 0.0,
+    "mean_outcomes": 0
+   }
+  ],
+  "selection": {
+   "original": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0,beta=0.5": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0,beta=1": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0,beta=2": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0.5,beta=0": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0.5,beta=0.5": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0.5,beta=1": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=0.5,beta=2": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=1,beta=0": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=1,beta=0.5": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=1,beta=1": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=1,beta=2": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=2,beta=0": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=2,beta=0.5": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=2,beta=1": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ],
+   "alpha=2,beta=2": [
+    "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+   ]
+  }
+ },
+ {
+  "input": "R2-it3-call1",
+  "n_candidates": 18,
+  "n_calibration_states": 150,
+  "existing_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "candidates": [
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- rewrite ?0, ?a@*; ?2 <- tactic000 ?1",
+    "occ": 19,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 38.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.12,
+    "mean_ms": 0.07084807846695185,
+    "fail_rate": 0.96,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.04
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 36,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 36.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.1666666666666667,
+    "mean_ms": 0.07965217654903729,
+    "fail_rate": 0.8333333333333334,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.16666666666666666
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 31,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 31.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.3066666666666666,
+    "mean_ms": 0.0951967326303323,
+    "fail_rate": 0.6933333333333334,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.30666666666666664
+   },
+   {
+    "text": "?0 <- tactic001 ?a; ?1 <- tactic000 ?0",
+    "occ": 26,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 26.0,
+    "n_states": 150,
+    "mean_prim_calls": 3.44,
+    "mean_ms": 0.2866245076681177,
+    "fail_rate": 0.88,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.12
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 48,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 24.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.3066666666666666,
+    "mean_ms": 0.11500391798714797,
+    "fail_rate": 0.6933333333333334,
+    "mean_outcomes_applicable": 2.5217391304347827,
+    "mean_outcomes": 0.7733333333333333
+   },
+   {
+    "text": "?0 <- -+_assoc ?a@*; ?1 <- rewrite ?0, ?a@*; ?2 <- tactic000 ?1",
+    "occ": 11,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 22.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.66,
+    "mean_ms": 0.1550652924925089,
+    "fail_rate": 0.78,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.22
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 20,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 20.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.04,
+    "mean_ms": 0.06381615996360779,
+    "fail_rate": 0.96,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.04
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 38,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 19.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.1666666666666667,
+    "mean_ms": 0.08771567915876706,
+    "fail_rate": 0.8333333333333334,
+    "mean_outcomes_applicable": 2,
+    "mean_outcomes": 0.3333333333333333
+   },
+   {
+    "text": "?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 18,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 18.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.12,
+    "mean_ms": 0.07699804690976937,
+    "fail_rate": 0.88,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.12
+   },
+   {
+    "text": "?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0",
+    "occ": 31,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 15.5,
+    "n_states": 150,
+    "mean_prim_calls": 10.04,
+    "mean_ms": 1.2217394712691505,
+    "fail_rate": 0.43333333333333335,
+    "mean_outcomes_applicable": 5.176470588235294,
+    "mean_outcomes": 2.933333333333333
+   },
+   {
+    "text": "?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 12,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 12.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.8533333333333333,
+    "mean_ms": 0.17141437313208976,
+    "fail_rate": 0.52,
+    "mean_outcomes_applicable": 1.7361111111111112,
+    "mean_outcomes": 0.8333333333333334
+   },
+   {
+    "text": "?0 <- -+_assoc ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 11,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 11.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.22,
+    "mean_ms": 0.09945119731128216,
+    "fail_rate": 0.78,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.22
+   },
+   {
+    "text": "?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 20,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 10.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.12,
+    "mean_ms": 0.09499885297069947,
+    "fail_rate": 0.88,
+    "mean_outcomes_applicable": 2.6666666666666665,
+    "mean_outcomes": 0.32
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- tactic000 ?0; ?2 <- rewrite ?1, ?a@*",
+    "occ": 2,
+    "steps": 3,
+    "params": 1,
+    "u_orig": 4.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.12,
+    "mean_ms": 0.07326517564555009,
+    "fail_rate": 0.96,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.04
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- tactic000 ?0",
+    "occ": 4,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 4.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.08,
+    "mean_ms": 0.06509670211623113,
+    "fail_rate": 0.96,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.04
+   },
+   {
+    "text": "?0 <- -0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 3,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 3.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0533333333333332,
+    "mean_ms": 0.061497907154262066,
+    "fail_rate": 0.9466666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.05333333333333334
+   },
+   {
+    "text": "?0 <- -+_assoc ?a@*; ?1 <- tactic000 ?0",
+    "occ": 3,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 3.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.44,
+    "mean_ms": 0.1156126552571853,
+    "fail_rate": 0.78,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.22
+   },
+   {
+    "text": "?0 <- tactic000 ?a; ?1 <- rewrite ?0, ?b@*",
+    "occ": 3,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 1.5,
+    "n_states": 150,
+    "mean_prim_calls": 2.52,
+    "mean_ms": 0.2823024770865838,
+    "fail_rate": 0.5466666666666666,
+    "mean_outcomes_applicable": 4.352941176470588,
+    "mean_outcomes": 1.9733333333333334
+   }
+  ],
+  "selection": {
+   "original": [],
+   "alpha=0,beta=0.5": [],
+   "alpha=0,beta=1": [],
+   "alpha=0,beta=2": [],
+   "alpha=0.5,beta=0": [],
+   "alpha=0.5,beta=0.5": [],
+   "alpha=0.5,beta=1": [],
+   "alpha=0.5,beta=2": [],
+   "alpha=1,beta=0": [],
+   "alpha=1,beta=0.5": [],
+   "alpha=1,beta=1": [],
+   "alpha=1,beta=2": [],
+   "alpha=2,beta=0": [],
+   "alpha=2,beta=0.5": [],
+   "alpha=2,beta=1": [],
+   "alpha=2,beta=2": []
+  }
+ },
+ {
+  "input": "R1-ep3-from-scratch",
+  "n_candidates": 10,
+  "n_calibration_states": 150,
+  "existing_tactics": [],
+  "candidates": [
+   {
+    "text": "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 192,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 192.0,
+    "n_states": 150,
+    "mean_prim_calls": 2.8133333333333335,
+    "mean_ms": 0.2188905281946063,
+    "fail_rate": 0.30000000000000004,
+    "mean_outcomes_applicable": 2.533333333333333,
+    "mean_outcomes": 1.7733333333333334
+   },
+   {
+    "text": "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 197,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 98.5,
+    "n_states": 150,
+    "mean_prim_calls": 2.8133333333333335,
+    "mean_ms": 0.319476337172091,
+    "fail_rate": 0.30000000000000004,
+    "mean_outcomes_applicable": 2.8666666666666667,
+    "mean_outcomes": 2.006666666666667
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 33,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 33.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.16,
+    "mean_ms": 0.07996715294818084,
+    "fail_rate": 0.8666666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.13333333333333333
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 30,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 30.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.2666666666666666,
+    "mean_ms": 0.09007197494308154,
+    "fail_rate": 0.7733333333333333,
+    "mean_outcomes_applicable": 1.1764705882352942,
+    "mean_outcomes": 0.26666666666666666
+   },
+   {
+    "text": "?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 48,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 24.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.2666666666666666,
+    "mean_ms": 0.1045642327517271,
+    "fail_rate": 0.7733333333333333,
+    "mean_outcomes_applicable": 2.764705882352941,
+    "mean_outcomes": 0.6266666666666667
+   },
+   {
+    "text": "?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?b@*",
+    "occ": 37,
+    "steps": 2,
+    "params": 2,
+    "u_orig": 18.5,
+    "n_states": 150,
+    "mean_prim_calls": 1.16,
+    "mean_ms": 0.08796711141864459,
+    "fail_rate": 0.8666666666666667,
+    "mean_outcomes_applicable": 2.3,
+    "mean_outcomes": 0.30666666666666664
+   },
+   {
+    "text": "?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 17,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 17.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0733333333333333,
+    "mean_ms": 0.07198568588743608,
+    "fail_rate": 0.9266666666666666,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.07333333333333333
+   },
+   {
+    "text": "?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 14,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 14.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.7333333333333334,
+    "mean_ms": 0.1486882877846559,
+    "fail_rate": 0.6133333333333333,
+    "mean_outcomes_applicable": 1.7586206896551724,
+    "mean_outcomes": 0.68
+   },
+   {
+    "text": "?0 <- -0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 3,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 3.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0533333333333332,
+    "mean_ms": 0.06874317458520333,
+    "fail_rate": 0.9466666666666667,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.05333333333333334
+   },
+   {
+    "text": "?0 <- +-_assoc ?a@*; ?1 <- rewrite ?0, ?a@*",
+    "occ": 2,
+    "steps": 2,
+    "params": 1,
+    "u_orig": 2.0,
+    "n_states": 150,
+    "mean_prim_calls": 1.0666666666666667,
+    "mean_ms": 0.07267677535613377,
+    "fail_rate": 0.9333333333333333,
+    "mean_outcomes_applicable": 1,
+    "mean_outcomes": 0.06666666666666667
+   }
+  ],
+  "selection": {
+   "original": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=0.5,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=1,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=0": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=0.5": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=1": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ],
+   "alpha=2,beta=2": [
+    "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+   ]
+  }
+ }
+]

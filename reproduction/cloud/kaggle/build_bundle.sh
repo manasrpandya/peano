@@ -8,7 +8,7 @@ mkdir -p "$OUT"
 tar -C "$ROOT" -czf "$OUT/code.tar.gz" \
   --exclude='__pycache__' --exclude='*.so' --exclude='environment/target' --exclude='learning/outputs' \
   environment theories domains learning foundation.py parser.py reproduction/eval_checkpoint.py \
-  reproduction/requirements-lock.txt reproduction/research 2>/dev/null || \
+  reproduction/requirements-lock.txt research 2>/dev/null || \
 tar -C "$ROOT" -czf "$OUT/code.tar.gz" \
   --exclude='__pycache__' --exclude='*.so' --exclude='environment/target' --exclude='learning/outputs' \
   environment theories domains learning foundation.py parser.py reproduction/eval_checkpoint.py \

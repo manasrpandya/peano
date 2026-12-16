@@ -1,0 +1,131 @@
+[
+ {
+  "iteration": 1,
+  "calls": [
+   {
+    "n_slices": 133,
+    "pairs_upstream": 8778,
+    "pairs_grouped": 3749,
+    "unique_lggs": 7,
+    "n_groups": 7,
+    "upstream_s": 0.06458935397677124,
+    "grouped_s": 0.15268245106562972,
+    "same_selection": true,
+    "n_unique_slices": 9,
+    "pairs_dedup": 8,
+    "occ_calls_upstream": 931,
+    "occ_calls_grouped": 237,
+    "occ_calls_dedup": 11,
+    "dedup_s": 0.010838689981028438,
+    "selected": [
+     "t_4_0_2: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+    ]
+   },
+   {
+    "n_slices": 82,
+    "pairs_upstream": 3321,
+    "pairs_grouped": 835,
+    "unique_lggs": 7,
+    "n_groups": 8,
+    "upstream_s": 0.013994570821523666,
+    "grouped_s": 0.11517963791266084,
+    "same_selection": true,
+    "n_unique_slices": 10,
+    "pairs_dedup": 8,
+    "occ_calls_upstream": 492,
+    "occ_calls_grouped": 102,
+    "occ_calls_dedup": 8,
+    "dedup_s": 0.002777806017547846,
+    "selected": []
+   }
+  ],
+  "run_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+  ],
+  "replayed_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+  ],
+  "matches_run": true
+ },
+ {
+  "iteration": 2,
+  "calls": [
+   {
+    "n_slices": 230,
+    "pairs_upstream": 26335,
+    "pairs_grouped": 5313,
+    "unique_lggs": 16,
+    "n_groups": 16,
+    "upstream_s": 0.18972314591519535,
+    "grouped_s": 0.18260193290188909,
+    "same_selection": true,
+    "n_unique_slices": 19,
+    "pairs_dedup": 18,
+    "occ_calls_upstream": 3450,
+    "occ_calls_grouped": 289,
+    "occ_calls_dedup": 19,
+    "dedup_s": 0.008459670003503561,
+    "selected": [
+     "t_7_0_2: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+    ]
+   },
+   {
+    "n_slices": 140,
+    "pairs_upstream": 9730,
+    "pairs_grouped": 1308,
+    "unique_lggs": 15,
+    "n_groups": 15,
+    "upstream_s": 0.1267479679081589,
+    "grouped_s": 0.02584929997101426,
+    "same_selection": true,
+    "n_unique_slices": 18,
+    "pairs_dedup": 17,
+    "occ_calls_upstream": 1960,
+    "occ_calls_grouped": 199,
+    "occ_calls_dedup": 18,
+    "dedup_s": 0.005612890934571624,
+    "selected": []
+   }
+  ],
+  "run_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "replayed_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "matches_run": true
+ },
+ {
+  "iteration": 3,
+  "calls": [
+   {
+    "n_slices": 256,
+    "pairs_upstream": 32640,
+    "pairs_grouped": 3365,
+    "unique_lggs": 19,
+    "n_groups": 19,
+    "upstream_s": 0.18604118702933192,
+    "grouped_s": 0.06247464893385768,
+    "same_selection": true,
+    "n_unique_slices": 23,
+    "pairs_dedup": 22,
+    "occ_calls_upstream": 4608,
+    "occ_calls_grouped": 357,
+    "occ_calls_dedup": 24,
+    "dedup_s": 0.011089149862527847,
+    "selected": []
+   }
+  ],
+  "run_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "replayed_tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "matches_run": true
+ }
+]

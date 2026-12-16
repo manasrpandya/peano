@@ -1,0 +1,135 @@
+{
+ "machine": "x86_64",
+ "python": "3.10.22",
+ "pythonhashseed": "0",
+ "rows": [
+  {
+   "target_slices": 4000,
+   "episodes": 3474,
+   "grouped_dedup_stats": {
+    "n_slices": 4000,
+    "n_unique_slices": 26,
+    "generalize_calls": 30,
+    "nonnull_lggs": 30,
+    "n_groups": 22,
+    "largest_group": 2,
+    "unique_lggs": 26,
+    "occurrence_calls": 34,
+    "seconds_slices": 0.4427674519829452,
+    "seconds_lgg": 0.028259512037038803,
+    "seconds_score_select": 0.0019214381463825703,
+    "seconds_total": 0.4729484021663666,
+    "n_candidates": 22
+   },
+   "grouped_dedup_selected": [
+    "(Step(arrows=('eval',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('*1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('/1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))"
+   ],
+   "grouped_dedup_peak_mb": 3.665896415710449,
+   "grouped_dedup_seconds": [
+    0.4765600070822984,
+    0.3680478991009295,
+    0.4815295881126076,
+    0.35802589380182326,
+    0.3165646509733051
+   ]
+  },
+  {
+   "target_slices": 7000,
+   "episodes": 6173,
+   "grouped_dedup_stats": {
+    "n_slices": 7001,
+    "n_unique_slices": 26,
+    "generalize_calls": 30,
+    "nonnull_lggs": 30,
+    "n_groups": 22,
+    "largest_group": 2,
+    "unique_lggs": 26,
+    "occurrence_calls": 34,
+    "seconds_slices": 0.6059776458423585,
+    "seconds_lgg": 0.05540093407034874,
+    "seconds_score_select": 0.001527335960417986,
+    "seconds_total": 0.6629059158731252,
+    "n_candidates": 22
+   },
+   "grouped_dedup_selected": [
+    "(Step(arrows=('eval',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('*1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('/1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))"
+   ],
+   "grouped_dedup_peak_mb": 6.522095680236816,
+   "grouped_dedup_seconds": [
+    0.6699289248790592,
+    0.5933693540282547,
+    0.7340552620589733,
+    0.6067489080596715,
+    0.7285456580575556
+   ]
+  },
+  {
+   "target_slices": 10000,
+   "episodes": 8780,
+   "grouped_dedup_stats": {
+    "n_slices": 10000,
+    "n_unique_slices": 26,
+    "generalize_calls": 30,
+    "nonnull_lggs": 30,
+    "n_groups": 22,
+    "largest_group": 2,
+    "unique_lggs": 26,
+    "occurrence_calls": 34,
+    "seconds_slices": 0.9063532119616866,
+    "seconds_lgg": 0.0775460759177804,
+    "seconds_score_select": 0.0018641289789229631,
+    "seconds_total": 0.98576341685839,
+    "n_candidates": 22
+   },
+   "grouped_dedup_selected": [
+    "(Step(arrows=('eval',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('/1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('*1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))"
+   ],
+   "grouped_dedup_peak_mb": 9.497353553771973,
+   "grouped_dedup_seconds": [
+    0.9955394640564919,
+    1.0078779270406812,
+    1.0032204810995609,
+    1.0049133971333504,
+    0.9968660660088062
+   ]
+  },
+  {
+   "target_slices": 20000,
+   "episodes": 17805,
+   "grouped_dedup_stats": {
+    "n_slices": 10000,
+    "n_unique_slices": 26,
+    "generalize_calls": 30,
+    "nonnull_lggs": 30,
+    "n_groups": 22,
+    "largest_group": 2,
+    "unique_lggs": 26,
+    "occurrence_calls": 34,
+    "seconds_slices": 1.9295636790338904,
+    "seconds_lgg": 0.07578788488171995,
+    "seconds_score_select": 0.0013255609665066004,
+    "seconds_total": 2.006677124882117,
+    "n_candidates": 22
+   },
+   "grouped_dedup_selected": [
+    "(Step(arrows=('eval',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('*1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))",
+    "(Step(arrows=('/1_id',), arguments=('?a@*',), result='?0', branch=None), Step(arrows=('rewrite',), arguments=('?0', '?a@*'), result='?1', branch=None))"
+   ],
+   "grouped_dedup_peak_mb": 19.104586601257324,
+   "grouped_dedup_seconds": [
+    2.0176179378759116,
+    2.0636074622161686,
+    1.9157802101690322,
+    1.9975618519820273,
+    2.208877968834713
+   ]
+  }
+ ]
+}

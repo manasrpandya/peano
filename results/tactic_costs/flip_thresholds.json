@@ -1,0 +1,43 @@
+{
+ "R2-it1-call1": {
+  "original": [
+   "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+  ],
+  "first_flip": {
+   "alpha_only": null,
+   "beta_only": null,
+   "equal": null
+  }
+ },
+ "R2-it2-call1": {
+  "original": [
+   "?0 <- tactic000 ?a; ?1 <- tactic000 ?0"
+  ],
+  "first_flip": {
+   "alpha_only": [
+    6.85,
+    []
+   ],
+   "beta_only": null,
+   "equal": null
+  }
+ },
+ "R2-it3-call1": {
+  "original": [],
+  "first_flip": {
+   "alpha_only": null,
+   "beta_only": null,
+   "equal": null
+  }
+ },
+ "R1-ep3-from-scratch": {
+  "original": [
+   "?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*"
+  ],
+  "first_flip": {
+   "alpha_only": null,
+   "beta_only": null,
+   "equal": null
+  }
+ }
+}

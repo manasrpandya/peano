@@ -103,14 +103,16 @@ def beam(model, problem, max_nodes, depth, seed):
 
 
 def check(a):
-    seen = seen_problems()
+    seen = set() if a.skip_overlap else seen_problems()
     rows = []
     m = RandomPolicy()
-    for fam in FAMILIES:
+    fams = a.families or list(FAMILIES)
+    for fam in fams:
         d = make_domain(fam)
         for seed in range(a.n):
             p = d.generate_derivation(seed)
-            row = {'family': fam, 'seed': seed, 'problem': p.description, 'overlaps_seen': p.description in seen}
+            row = {'family': fam, 'seed': seed, 'problem': p.description,
+                   'overlaps_seen': None if a.skip_overlap else p.description in seen}
             sol = None
             t0 = time.time()
             for r in range(3):
@@ -124,7 +126,7 @@ def check(a):
         sub = [r for r in rows if r['family'] == fam]
         print(fam, 'random-large solved', sum(r['random_large_solved'] for r in sub), '/', len(sub),
               'overlap', sum(r['overlaps_seen'] for r in sub), flush=True)
-        json.dump(rows, open(os.path.join(a.out, 'solvability.json'), 'w'), indent=1)
+        json.dump(rows, open(os.path.join(a.out, f'solvability{a.suffix}.json'), 'w'), indent=1)
 
 
 def evaluate(a):
@@ -158,6 +160,9 @@ if __name__ == '__main__':
     ap.add_argument('--n', type=int, default=30)
     ap.add_argument('--agent', action='append', default=[])
     ap.add_argument('--device', default='cuda')
+    ap.add_argument('--families', nargs='*', default=None)
+    ap.add_argument('--suffix', default='')
+    ap.add_argument('--skip-overlap', action='store_true')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     check(a) if a.cmd == 'check' else evaluate(a)

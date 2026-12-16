@@ -1,0 +1,20 @@
+{
+ "R2": {
+  "train_episodes": 208,
+  "train_decisions": 623,
+  "multi_positive_states": 9,
+  "states": 458
+ },
+ "R2+R1x": {
+  "train_episodes": 373,
+  "train_decisions": 1086,
+  "multi_positive_states": 27,
+  "states": 558
+ },
+ "heldout": {
+  "episodes": 121,
+  "decisions": 387,
+  "states_also_in_train": 0,
+  "multi_positive_states": 25
+ }
+}
