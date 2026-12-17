@@ -50,16 +50,22 @@ Train (R2): 208 episodes / 623 decisions, 9 of 458 states with >1 positive. Trai
 
 | condition | data | seeds | top-1 acc (recorded) | top-1 acc (any known positive) | arrow acc | outcome acc | NLL | Δacc vs single/R2 (paired) | p (paired t) |
 |---|---|---|---|---|---|---|---|---|---|
-| single | R2 | 5 | 64.8 ± 2.0 | 66.2 ± 2.3 | 51.5 ± 3.0 | 95.9 ± 4.3 | 1.228 | — | — |
-| multi | R2 | 5 | 62.4 ± 4.7 | 63.9 ± 4.7 | 47.1 ± 6.9 | 98.1 ± 4.2 | 1.178 | -2.4 | 0.18 |
-| single | R2+R1x | 5 | 62.4 ± 3.6 | 64.0 ± 3.6 | 50.0 ± 3.7 | 91.4 ± 8.3 | 1.226 | -2.4 | 0.27 |
-| multi | R2+R1x | 5 | 61.1 ± 2.8 | 62.7 ± 2.8 | 46.6 ± 5.5 | 95.2 ± 4.5 | 1.150 | -3.7 | 0.089 |
-| single_noaug | R2 | 5 | 56.7 ± 13.0 | 58.2 ± 13.2 | 40.2 ± 17.2 | 95.3 ± 4.3 | 1.263 | -8.1 | 0.23 |
+| single | R2 | 10 | 65.0 ± 1.4 | 66.4 ± 1.5 | 50.8 ± 2.1 | 97.9 ± 3.6 | 1.190 | — | — |
+| multi | R2 | 10 | 63.8 ± 3.5 | 65.2 ± 3.4 | 48.7 ± 4.9 | 99.1 ± 3.0 | 1.145 | -1.2 | 0.19 |
+| single | R2+R1x | 10 | 62.4 ± 3.5 | 64.0 ± 3.5 | 50.1 ± 2.4 | 91.1 ± 10.1 | 1.223 | -2.6 | 0.061 |
+| multi | R2+R1x | 10 | 62.1 ± 2.9 | 63.6 ± 2.9 | 48.4 ± 4.2 | 94.1 ± 7.4 | 1.221 | -2.9 | 0.021 |
+| single_noaug | R2 | 10 | 61.3 ± 10.0 | 62.7 ± 10.2 | 45.9 ± 13.3 | 97.1 ± 3.6 | 1.214 | -3.7 | 0.27 |
 
-Device/time: cuda, ≈28 s per 2048-step fit.
+Device/time: cuda, ≈61 s per 2048-step fit.
 
 ## Generalization benchmark (unseen structures)
 
-| family | example | overlap with seen problems | random policy, 20k nodes ×3 restarts | solved by nobody |
-|---|---|---|---|---|
-| gen-subst-large | `(= x (* (* 88 -10) (* 20 23)))` | 0 | 22/30 | 8/30 |
+| family | example | overlap with seen problems | random policy, 20k nodes ×3 restarts | R1 (1000 nodes) | R2 (1000 nodes) | R4 (1000 nodes) | solved by nobody |
+|---|---|---|---|---|---|---|---|
+| gen-subst-large | `(= x (* (* 88 -10) (* 20 23)))` | 0 | 22/30 | 27/30 | 30/30 | 30/30 | 0/30 |
+| gen-subst-deep | `(= x (/ 8 (/ -1 (/ 1 -3))))` | 0 | 0/30 | 27/30 | 30/30 | 30/30 | 0/30 |
+| gen-comb-reordered | `(= answer (/ (* 8 x) 2))` | 0 | 10/30 | 12/30 | 25/30 | 29/30 | 1/30 |
+| gen-add-reordered | `(= (+ 8 x) 2)` | 0 | 7/30 | 8/30 | 0/30 (11 aborted) | 3/30 (8 aborted) | 22/30 |
+| gen-add-large | `(= (- x 88) 20)` | 0 | 1/30 | 1/30 | 30/30 | 18/30 (3 aborted) | 0/30 |
+| gen-mul-reordered | `(= 8 (/ x -1))` | 0 | 0/30 | 0/30 | 0/30 | 0/30 (3 aborted) | 30/30 |
+| gen-two-reordered | `(= (- 8 (* x 2)) 4)` | 0 | 0/30 | 0/30 | 0/30 (1 aborted) | 0/30 (6 aborted) | 30/30 |

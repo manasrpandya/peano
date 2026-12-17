@@ -40,8 +40,18 @@ at lr 1e-3, eval seeds 0–99 per section).
 
 ## 2. Reproduction
 
-See `results/reproduction/summary.md` and `REPRODUCTION.md` (configuration, deviations,
-patches). Filled in after the final evaluation — see FINAL_HANDOFF.md §2.
+Tables: `results/reproduction/summary.md` (per-iteration in-loop evaluation of R1, R2, R4, with
+non-degenerate counts; post-hoc evaluations of final checkpoints on 100 problems/section).
+Plots: `results/reproduction/plots/` (`learning_curves.png`, `domain_comparison.png`, ...).
+Configuration and deviations: `REPRODUCTION.md`. Interpretation: `FINAL_HANDOFF.md` §2.
+
+| paper item | our result | verdict |
+|---|---|---|
+| Fig. 2a: bare agent solves only degenerate equations | R1 checkpoint 33, 100 problems/section: 89, 95, 18, 30, 1; no non-degenerate equation solved in any evaluation (the one two-step success is `x·1+0=2`) | reproduced |
+| Fig. 2b: tactic induction eventually solves all sections | R2 checkpoint 33, 100 problems/section: 99, 95, 100, 100, 76 | reproduced qualitatively (two-step 76%, not 100%) |
+| Fig. 7: induced curriculum has fewer inversions than random | 4.75M (99% CI 4.24–5.31M) vs 7.17M (7.15–7.19M), max 14.33M | reproduced |
+| Fig. 2c: 2nd-generation agent learns last section earlier | R4 never ahead of R2; checkpoint 21: 60/71/22 on the equation sections vs R2 100/100/76 at 33 (20/20, 20/20, 15/20 in-loop at 21) | not reproduced (1 seed) |
+| Fig. 6: tactics raise random-policy solution probability | R2's final solutions are single tactic applications (log10 p ≈ −1.6) vs R1 (axioms) −2.6 to −6.2 | direction reproduced; not numerically comparable |
 
 ## 3. Original contribution C1 — exact, fast tactic induction
 
@@ -51,7 +61,8 @@ and counts each unique LGG's occurrences against every slice (O(U·N)). With `ac
 the slice count grows with the run up to `MAX_SLICES = 10,000`.
 
 **What we found when profiling.** (`results/profiling/profile.md`)
-- In our pilot (≤ 256 slices per call) induction is < 0.04% of iteration time: search dominates.
+- In our runs (82–981 slices per call over 33 iterations of R2) induction is ≤ 0.8% of iteration
+  time: search dominates.
   The optimisation therefore does **not** speed up our training runs; it removes a quadratic
   time *and memory* cost that grows with run length.
 - 57–90% of pairs are rejected by `generalize` because their arrow sequences differ — but those
@@ -79,8 +90,10 @@ the slice count grows with the run up to `MAX_SLICES = 10,000`.
 0/1/7/123): identical selected tactics (names and bodies), identical full scored candidate list in
 identical order, versus the *untouched* upstream function, on every saved episode file of both
 runs, with and without existing tactics, and on synthetic inputs with heavy duplication.
-Replaying the exact inputs of all induction calls of the R2 run reproduces the tactics the run
-actually induced (`results/induction_bench/replay_R2.json`).
+Replaying the exact inputs of all 61 induction calls of the 33-iteration R2 run gives identical
+selections for upstream, grouped and dedup in every call and reproduces the tactics the run
+actually induced at every iteration (`results/induction_bench/replay_R2_full.json`; the earlier
+3-iteration replay is kept in `replay_R2.json`).
 
 **Results.** (`results/RESULTS_TABLES.md` §C1, `results/plots/induction_runtime.png`,
 `induction_memory.png`). At 4,000 slices: upstream 46.5 s median and ≈2.0 GB peak traced memory;
@@ -133,7 +146,9 @@ released architecture and budget (2048 steps), problem-disjoint held-out split, 
 {single, multi-positive loss} × {R2 data, R2 + R1 trajectories rewritten with R2's tactics} plus a
 no-solution-augmentation ablation; paired seeds. Results: `results/RESULTS_TABLES.md` §C3 and
 `results/plots/offline_policy.png`. No condition differs significantly from the original
-objective; the original single-positive loss on R2 data has the highest mean held-out accuracy.
+objective after correcting for the four comparisons (10 paired seeds; smallest p = 0.021 for
+multi/R2+R1x, which is *lower* than the baseline; Bonferroni threshold 0.0125); the original
+single-positive loss on R2 data has the highest mean held-out accuracy (65.0 ± 1.4%).
 Removing solution augmentation lowers mean accuracy and greatly increases seed variance (one seed
 collapses), consistent with augmentation acting as a regulariser, but is not significant at this
 number of seeds. Limitation: offline next-action accuracy is a proxy; search success was not
@@ -141,5 +156,12 @@ measured for these models.
 
 ## 6. Generalization benchmark
 
-See `research/generalization.py` and `results/RESULTS_TABLES.md` (filled after the final
-evaluation).
+`research/generalization.py`; table in `results/RESULTS_TABLES.md`. Seven families, 30 problems
+each, zero overlap with any saved training or evaluation problem. A random policy with a large
+budget (20k nodes × 3 restarts) establishes solvability; agents search with the training budget
+(1000 nodes) and a 2.5 GB per-problem memory guard (`research/memguard.py`; aborted problems count
+as failures and are reported). The tactic agents transfer to larger constants and deeper nesting
+(R2: 30/30 on both) but not to reordered equations (`8+x=2`, `8=x/-1`, `8-2x=4`: 0/30 for R2).
+Two of the reordered families are also unsolved by the random search, i.e. hard in Peano's axiom
+set; on `8+x=2` (random: 7/30) the tactic agents do worse than random search (R2 0/30, R4 3/30), while R1 solves 8/30, all of the degenerate form `0+x=k`. The learned tactics
+fit the surface form of the training distribution.

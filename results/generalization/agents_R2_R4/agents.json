@@ -1,0 +1,4202 @@
+[
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.5661728382110596,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.2871105670928955,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.21788883209228516,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.22013449668884277,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.2214195728302002,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.22406315803527832,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.2191627025604248,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.2764413356781006,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.28554487228393555,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.3444063663482666,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.21944141387939453,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.3406095504760742,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.35681867599487305,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.2789175510406494,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.21886396408081055,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.28682994842529297,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.3091409206390381,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.4171428680419922,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.28696155548095703,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.22171926498413086,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.28743577003479004,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.26929712295532227,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.21917414665222168,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.28794169425964355,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.3418867588043213,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.38269758224487305,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.28519439697265625,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.3526606559753418,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.22008347511291504,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-large",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.22197842597961426,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.2713499069213867,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.27126479148864746,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.29284048080444336,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.31284523010253906,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.270585298538208,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.2928793430328369,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.29333019256591797,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 7,
+  "success": true,
+  "seconds": 1.1105270385742188,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.29268813133239746,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.30657529830932617,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.3138880729675293,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.31634068489074707,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.27791285514831543,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.37523889541625977,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.36119508743286133,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.29346418380737305,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.2729790210723877,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.2868349552154541,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.2934706211090088,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.3193073272705078,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.3623034954071045,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.29448819160461426,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.29787635803222656,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.2696652412414551,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.36137938499450684,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.2696101665496826,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.3562655448913574,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 27,
+  "success": true,
+  "seconds": 1.0881822109222412,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.3880348205566406,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-subst-deep",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.3730309009552002,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.3746931552886963,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 0.3598308563232422,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.6109409332275391,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 3,
+  "success": true,
+  "seconds": 1.0898947715759277,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.49527692794799805,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.3948633670806885,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.5124948024749756,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.6443772315979004,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.4752204418182373,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 3.7237491607666016,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.4997217655181885,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.4056742191314697,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.4129486083984375,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.39112329483032227,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.5851192474365234,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 0.9593358039855957,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.4253711700439453,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.25569939613342285,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.4847128391265869,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.6793971061706543,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 2.6162900924682617,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 2.7967612743377686,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.4268758296966553,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.4284210205078125,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.39130115509033203,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.22469019889831543,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.42783641815185547,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.39466071128845215,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.5348184108734131,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-comb-reordered",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.5002539157867432,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 25.492259740829468,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 25.275167226791382,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 30.71631121635437,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 23.84594225883484,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 4,
+  "success": false,
+  "seconds": 24.455618619918823,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 22.938508987426758,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 21.566569566726685,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 29.087237119674683,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 8,
+  "success": false,
+  "seconds": 11.651867151260376,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 35.362056732177734,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 19.763389587402344,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 8.004477977752686,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 14.189924478530884,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 34.73173975944519,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 24.79952311515808,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 24.300607442855835,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 16.700196504592896,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 32.45096492767334,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 18,
+  "success": false,
+  "seconds": 16.290969133377075,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 27.64702343940735,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 16.591594457626343,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 17.264426469802856,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 16.761403560638428,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 21.653099060058594,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 56.03219270706177,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 18.399388551712036,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 20.031793355941772,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 30.96050214767456,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 54.42388153076172,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 23.88113021850586,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.275759220123291,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.27332186698913574,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.2730569839477539,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.27217626571655273,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.2724881172180176,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.27240657806396484,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.2728006839752197,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.27251243591308594,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.27363109588623047,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.27231407165527344,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.2719733715057373,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.27225255966186523,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.27222204208374023,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.27228784561157227,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.2728922367095947,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.27207088470458984,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.2732522487640381,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.27385544776916504,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.27155518531799316,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.27231311798095703,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.3006584644317627,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.3038032054901123,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.2766854763031006,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.27272653579711914,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.27358245849609375,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.2723267078399658,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.27202820777893066,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.27316999435424805,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.27286314964294434,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-add-large",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.27295851707458496,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 14.814727783203125,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 16.576123237609863,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 11.514270782470703,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 16.63898468017578,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 4,
+  "success": false,
+  "seconds": 13.42113471031189,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 12.948269605636597,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 16.249245405197144,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 6.480409383773804,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 8,
+  "success": false,
+  "seconds": 11.456998348236084,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 13.84016227722168,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 17.539963960647583,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 15.429433107376099,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 13.105810642242432,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 16.91091513633728,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 14.836283445358276,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 17.2437481880188,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 14.882299184799194,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 12.176605939865112,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 18,
+  "success": false,
+  "seconds": 9.022624731063843,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 12.377365589141846,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 19.98340153694153,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 13.385122776031494,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 9.124628067016602,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 9.785362958908081,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 6.86081075668335,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 10.342998027801514,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 6.4864678382873535,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 11.356662273406982,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 12.676052808761597,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-mul-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 10.147667407989502,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 14.044019937515259,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 13.00449514389038,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 20.865379810333252,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 12.749142169952393,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 4,
+  "success": false,
+  "seconds": 25.393019437789917,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 5.038188457489014,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 16.247098684310913,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 1.704179286956787,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 8,
+  "success": false,
+  "seconds": 17.16068935394287,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 21.867526292800903,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 18.188226461410522,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 17.67422866821289,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 11.615339756011963,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 20.60323190689087,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 16.562615156173706,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 16.361702919006348,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 13.542376279830933,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 13.864799737930298,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 18,
+  "success": false,
+  "seconds": 12.639286994934082,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 14.932620525360107,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 14.335806846618652,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 13.715508937835693,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 12.890202522277832,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 16.705814599990845,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 14.864608526229858,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 23.648075103759766,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 16.28102397918701,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 21.262901306152344,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 19.496009826660156,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R2",
+  "checkpoint": "../reproduction/runs/pilot_R2/33.pt",
+  "family": "gen-two-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 151.1749849319458,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.41887855529785156,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.22092032432556152,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.22093868255615234,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.22385430335998535,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.2206249237060547,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.22066092491149902,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.22043251991271973,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.22125697135925293,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.22031211853027344,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.2709643840789795,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.22013044357299805,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.2721283435821533,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.22421479225158691,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.22128939628601074,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.22100043296813965,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.22046518325805664,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.2884635925292969,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.4211466312408447,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.29012346267700195,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.22098302841186523,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.29326868057250977,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.2709987163543701,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.21979141235351562,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.2819092273712158,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.2723734378814697,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.4152364730834961,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.22121357917785645,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.2709219455718994,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.22028875350952148,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-large",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.22018218040466309,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.22175884246826172,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.22182893753051758,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.22014212608337402,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.27126407623291016,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.22330904006958008,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.22065258026123047,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.2221078872680664,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.3431394100189209,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.22065448760986328,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.2221543788909912,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.22152042388916016,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.22079896926879883,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.22031378746032715,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.2207043170928955,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.3694021701812744,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.22107481956481934,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.2211933135986328,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.22026872634887695,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.2206428050994873,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.35883021354675293,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.22082901000976562,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.22137951850891113,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.22192955017089844,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.22108983993530273,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.22139406204223633,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.22043704986572266,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.22122788429260254,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.34787917137145996,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.22050046920776367,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-subst-deep",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.3588261604309082,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 0,
+  "success": true,
+  "seconds": 0.3329639434814453,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.6753664016723633,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 2,
+  "success": true,
+  "seconds": 1.5475678443908691,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 3,
+  "success": true,
+  "seconds": 1.2347352504730225,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 4,
+  "success": true,
+  "seconds": 1.1431503295898438,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 5,
+  "success": true,
+  "seconds": 0.7023460865020752,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 6,
+  "success": true,
+  "seconds": 6.5922815799713135,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 7,
+  "success": true,
+  "seconds": 0.3296036720275879,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 8,
+  "success": true,
+  "seconds": 1.0823280811309814,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 11.234195709228516,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 10,
+  "success": true,
+  "seconds": 4.727379083633423,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 11,
+  "success": true,
+  "seconds": 0.380704402923584,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 12,
+  "success": true,
+  "seconds": 0.3847644329071045,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 13,
+  "success": true,
+  "seconds": 0.6528396606445312,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 14,
+  "success": true,
+  "seconds": 1.496638298034668,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 15,
+  "success": true,
+  "seconds": 1.072220802307129,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 16,
+  "success": true,
+  "seconds": 0.7587862014770508,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 17,
+  "success": true,
+  "seconds": 0.21993207931518555,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 18,
+  "success": true,
+  "seconds": 1.1301257610321045,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 19,
+  "success": true,
+  "seconds": 2.064298391342163,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 20,
+  "success": true,
+  "seconds": 2.2660887241363525,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 21,
+  "success": true,
+  "seconds": 3.5295050144195557,
+  "memory_aborted": false,
+  "steps": 5
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.5883693695068359,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 23,
+  "success": true,
+  "seconds": 0.38826584815979004,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 24,
+  "success": true,
+  "seconds": 0.38576602935791016,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 25,
+  "success": true,
+  "seconds": 0.2198030948638916,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.6306595802307129,
+  "memory_aborted": false,
+  "steps": 3
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 27,
+  "success": true,
+  "seconds": 0.3862721920013428,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 28,
+  "success": true,
+  "seconds": 6.375242471694946,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-comb-reordered",
+  "seed": 29,
+  "success": true,
+  "seconds": 2.4760618209838867,
+  "memory_aborted": false,
+  "steps": 4
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 21.3797287940979,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 29.4171621799469,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 14.431770086288452,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 21.631642818450928,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 4,
+  "success": true,
+  "seconds": 13.603795766830444,
+  "memory_aborted": false,
+  "steps": 5
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 27.536455869674683,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 28.958714723587036,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 8.954212427139282,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 8,
+  "success": true,
+  "seconds": 6.084393262863159,
+  "memory_aborted": false,
+  "steps": 5
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 20.821962594985962,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 58.09335708618164,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 7.818524122238159,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 38.639060974121094,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 21.569042205810547,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 37.247331380844116,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 31.95795965194702,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 10.95465898513794,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 36.722174644470215,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 18,
+  "success": true,
+  "seconds": 8.344444513320923,
+  "memory_aborted": false,
+  "steps": 5
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 7.397757291793823,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 24.620842695236206,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 26.09553599357605,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 11.20225191116333,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 23.0079345703125,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 40.11451053619385,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 15.565444946289062,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 23.592669010162354,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 7.833189010620117,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 26.233980178833008,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 14.198342323303223,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 0,
+  "success": false,
+  "seconds": 32.25399303436279,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 1,
+  "success": true,
+  "seconds": 0.2788665294647217,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 2,
+  "success": true,
+  "seconds": 0.27719616889953613,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 3,
+  "success": true,
+  "seconds": 0.2792196273803711,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 4,
+  "success": true,
+  "seconds": 0.28525710105895996,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 5,
+  "success": false,
+  "seconds": 31.738799810409546,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 6,
+  "success": true,
+  "seconds": 0.28618383407592773,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 7,
+  "success": false,
+  "seconds": 7.827709913253784,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 8,
+  "success": true,
+  "seconds": 0.2754335403442383,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 9,
+  "success": true,
+  "seconds": 0.6764473915100098,
+  "memory_aborted": false,
+  "steps": 2
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 10,
+  "success": true,
+  "seconds": 0.2731335163116455,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 11,
+  "success": false,
+  "seconds": 9.15536618232727,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 12,
+  "success": false,
+  "seconds": 32.77436089515686,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 13,
+  "success": false,
+  "seconds": 8.702006340026855,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 14,
+  "success": true,
+  "seconds": 0.2811295986175537,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 15,
+  "success": true,
+  "seconds": 0.274155855178833,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 16,
+  "success": false,
+  "seconds": 50.34552240371704,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 17,
+  "success": false,
+  "seconds": 38.72435975074768,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 18,
+  "success": true,
+  "seconds": 0.28309059143066406,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 19,
+  "success": true,
+  "seconds": 0.2795383930206299,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 20,
+  "success": true,
+  "seconds": 0.22773432731628418,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 21,
+  "success": true,
+  "seconds": 0.2742269039154053,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 22,
+  "success": true,
+  "seconds": 0.2268078327178955,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 23,
+  "success": false,
+  "seconds": 22.44168257713318,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 24,
+  "success": false,
+  "seconds": 32.33434581756592,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 25,
+  "success": false,
+  "seconds": 24.37917923927307,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 26,
+  "success": true,
+  "seconds": 0.288297176361084,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 27,
+  "success": false,
+  "seconds": 42.437713861465454,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 28,
+  "success": true,
+  "seconds": 0.27525854110717773,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-add-large",
+  "seed": 29,
+  "success": true,
+  "seconds": 0.27419042587280273,
+  "memory_aborted": false,
+  "steps": 1
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 27.480836868286133,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 8.319782495498657,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 12.949824571609497,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 8.38083028793335,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 4,
+  "success": false,
+  "seconds": 9.915951251983643,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 14.192163944244385,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 16.534122943878174,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 4.290417909622192,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 8,
+  "success": false,
+  "seconds": 11.246768712997437,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 19.321772813796997,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 11.726860761642456,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 23.108074426651,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 14.029602527618408,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 16.06837224960327,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 15.186566591262817,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 12.625158071517944,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 28.861173629760742,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 23.468068838119507,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 18,
+  "success": false,
+  "seconds": 9.374633550643921,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 14.692185878753662,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 11.492857456207275,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 9.761334657669067,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 11.566975116729736,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 4.473701477050781,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 3.6560328006744385,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 16.144022941589355,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 11.539989709854126,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 24.760374546051025,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 12.139957189559937,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-mul-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 15.356820583343506,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 0,
+  "success": false,
+  "seconds": 13.891974210739136,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 1,
+  "success": false,
+  "seconds": 86.05496954917908,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 2,
+  "success": false,
+  "seconds": 16.03188443183899,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 3,
+  "success": false,
+  "seconds": 17.041568994522095,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 4,
+  "success": false,
+  "seconds": 44.5596342086792,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 5,
+  "success": false,
+  "seconds": 16.22758436203003,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 6,
+  "success": false,
+  "seconds": 29.966227769851685,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 7,
+  "success": false,
+  "seconds": 36.87831234931946,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 8,
+  "success": false,
+  "seconds": 20.549865007400513,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 9,
+  "success": false,
+  "seconds": 22.34617781639099,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 10,
+  "success": false,
+  "seconds": 32.707249879837036,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 11,
+  "success": false,
+  "seconds": 44.021045446395874,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 12,
+  "success": false,
+  "seconds": 147.29328155517578,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 13,
+  "success": false,
+  "seconds": 70.25132513046265,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 14,
+  "success": false,
+  "seconds": 27.361931800842285,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 15,
+  "success": false,
+  "seconds": 19.868310689926147,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 16,
+  "success": false,
+  "seconds": 27.537739992141724,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 17,
+  "success": false,
+  "seconds": 31.062791109085083,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 18,
+  "success": false,
+  "seconds": 19.225645303726196,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 19,
+  "success": false,
+  "seconds": 38.6056969165802,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 20,
+  "success": false,
+  "seconds": 12.548434257507324,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 21,
+  "success": false,
+  "seconds": 31.54337978363037,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 22,
+  "success": false,
+  "seconds": 29.939299821853638,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 23,
+  "success": false,
+  "seconds": 20.740399599075317,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 24,
+  "success": false,
+  "seconds": 29.727842807769775,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 25,
+  "success": false,
+  "seconds": 14.550512075424194,
+  "memory_aborted": true,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 26,
+  "success": false,
+  "seconds": 28.60095477104187,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 27,
+  "success": false,
+  "seconds": 22.934953927993774,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 28,
+  "success": false,
+  "seconds": 20.70166301727295,
+  "memory_aborted": false,
+  "steps": null
+ },
+ {
+  "agent": "R4",
+  "checkpoint": "../reproduction/runs/R4/21.pt",
+  "family": "gen-two-reordered",
+  "seed": 29,
+  "success": false,
+  "seconds": 40.09926223754883,
+  "memory_aborted": false,
+  "steps": null
+ }
+]

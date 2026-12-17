@@ -272,6 +272,890 @@
      "solved_nondegenerate": 0,
      "attempted_nondegenerate": 20
     }
+   },
+   {
+    "iteration": 8,
+    "checkpoint": "7.pt",
+    "subst-eval": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 9,
+    "checkpoint": "8.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 10,
+    "checkpoint": "9.pt",
+    "subst-eval": {
+     "solved": 16,
+     "attempted": 20,
+     "solved_nondegenerate": 16,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 11,
+    "checkpoint": "10.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 12,
+    "checkpoint": "11.pt",
+    "subst-eval": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 13,
+    "checkpoint": "12.pt",
+    "subst-eval": {
+     "solved": 18,
+     "attempted": 20,
+     "solved_nondegenerate": 18,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 14,
+    "checkpoint": "13.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 15,
+    "checkpoint": "14.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 16,
+    "checkpoint": "15.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 17,
+    "checkpoint": "16.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 18,
+    "checkpoint": "17.pt",
+    "subst-eval": {
+     "solved": 16,
+     "attempted": 20,
+     "solved_nondegenerate": 16,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 19,
+    "checkpoint": "18.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 20,
+    "checkpoint": "19.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 21,
+    "checkpoint": "20.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 22,
+    "checkpoint": "21.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 23,
+    "checkpoint": "22.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 24,
+    "checkpoint": "23.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 25,
+    "checkpoint": "24.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 26,
+    "checkpoint": "25.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 27,
+    "checkpoint": "26.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 28,
+    "checkpoint": "27.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 29,
+    "checkpoint": "28.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 30,
+    "checkpoint": "29.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 31,
+    "checkpoint": "30.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 32,
+    "checkpoint": "31.pt",
+    "subst-eval": {
+     "solved": 18,
+     "attempted": 20,
+     "solved_nondegenerate": 18,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 8,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 33,
+    "checkpoint": "32.pt",
+    "subst-eval": {
+     "solved": 17,
+     "attempted": 20,
+     "solved_nondegenerate": 17,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
    }
   ],
   "checkpoints": [
@@ -282,14 +1166,91 @@
    4,
    5,
    6,
-   7
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
   ],
-  "train_attempted": 2000,
-  "train_solved": 655,
-  "completed_iterations": 8,
+  "train_attempted": 8500,
+  "train_solved": 3513,
+  "completed_iterations": 34,
   "tactics": [],
-  "hours_total": 5.143189093934165,
-  "posthoc": {}
+  "hours_total": 21.88532806707753,
+  "posthoc": {
+   "ckpt33-seeds0_100": {
+    "run": "/home/pandya/work/projects/peano/reproduction/runs/pilot_R1",
+    "checkpoint": "33.pt",
+    "tactics": null,
+    "n_tactics": 0,
+    "seeds": [
+     0,
+     100
+    ],
+    "max_nodes": 1000,
+    "max_depth": 18,
+    "device": "cuda",
+    "domains": {
+     "subst-eval": {
+      "solved": 89,
+      "attempted": 100,
+      "seconds": 297.0392701625824,
+      "solved_nondegenerate": 89,
+      "attempted_nondegenerate": 100
+     },
+     "comb-like": {
+      "solved": 95,
+      "attempted": 100,
+      "seconds": 308.73238372802734,
+      "solved_nondegenerate": 95,
+      "attempted_nondegenerate": 100
+     },
+     "one-step-add-eq": {
+      "solved": 18,
+      "attempted": 100,
+      "seconds": 931.3228769302368,
+      "solved_nondegenerate": 0,
+      "attempted_nondegenerate": 82
+     },
+     "one-step-mul-eq": {
+      "solved": 30,
+      "attempted": 100,
+      "seconds": 558.7741847038269,
+      "solved_nondegenerate": 0,
+      "attempted_nondegenerate": 70
+     },
+     "two-step-eq": {
+      "solved": 1,
+      "attempted": 100,
+      "seconds": 581.803642988205,
+      "solved_nondegenerate": 1,
+      "attempted_nondegenerate": 100
+     }
+    }
+   }
+  }
  },
  "pilot_R2": {
   "evals": [
@@ -666,6 +1627,822 @@
      "solved_nondegenerate": 0,
      "attempted_nondegenerate": 20
     }
+   },
+   {
+    "iteration": 11,
+    "checkpoint": "10.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 10,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 2,
+     "attempted": 20,
+     "solved_nondegenerate": 2,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 12,
+    "checkpoint": "11.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 16,
+     "attempted": 20,
+     "solved_nondegenerate": 7,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 2,
+     "attempted": 20,
+     "solved_nondegenerate": 2,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 13,
+    "checkpoint": "12.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 10,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 6,
+     "attempted": 20,
+     "solved_nondegenerate": 6,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 14,
+    "checkpoint": "13.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 15,
+    "checkpoint": "14.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 10,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 4,
+     "attempted": 20,
+     "solved_nondegenerate": 4,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 16,
+    "checkpoint": "15.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 11,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 17,
+    "checkpoint": "16.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 13,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 18,
+    "checkpoint": "17.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 19,
+    "checkpoint": "18.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 20,
+    "checkpoint": "19.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 21,
+    "checkpoint": "20.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 22,
+    "checkpoint": "21.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 23,
+    "checkpoint": "22.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 24,
+    "checkpoint": "23.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 25,
+    "checkpoint": "24.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 26,
+    "checkpoint": "25.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 27,
+    "checkpoint": "26.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 28,
+    "checkpoint": "27.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 29,
+    "checkpoint": "28.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 30,
+    "checkpoint": "29.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 31,
+    "checkpoint": "30.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 32,
+    "checkpoint": "31.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 33,
+    "checkpoint": "32.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 34,
+    "checkpoint": "33.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 11,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 14,
+     "attempted": 20,
+     "solved_nondegenerate": 14,
+     "attempted_nondegenerate": 20
+    }
    }
   ],
   "checkpoints": [
@@ -678,11 +2455,35 @@
    6,
    7,
    8,
-   9
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
   ],
-  "train_attempted": 2250,
-  "train_solved": 910,
-  "completed_iterations": 10,
+  "train_attempted": 8000,
+  "train_solved": 6047,
+  "completed_iterations": 34,
   "tactics": [
    "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
    "tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0",
@@ -693,9 +2494,976 @@
    "tactic006: ?0 <- tactic001 ?a; ?1 <- tactic000 ?0",
    "tactic007: ?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*",
    "tactic008: ?0 <- -+_assoc ?a@*; ?1 <- tactic002 ?0, ?a",
-   "tactic009: ?0 <- tactic002 ?a, ?b; ?1 <- tactic003 ?0"
+   "tactic009: ?0 <- tactic002 ?a, ?b; ?1 <- tactic003 ?0",
+   "tactic010: ?0 <- tactic005 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic002 ?1, ?0",
+   "tactic011: ?0 <- add_eq ?a, ?b; ?1 <- tactic010 ?0",
+   "tactic012: ?0 <- tactic008 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic002 ?1, ?0",
+   "tactic013: ?0 <- */_assoc_r ?a@*; ?1 <- tactic009 ?0, ?a",
+   "tactic014: ?0 <- tactic008 ?a; ?1 <- tactic007 ?0",
+   "tactic015: ?0 <- */_assoc_l ?a@*; ?1 <- tactic009 ?0, ?a",
+   "tactic016: ?0 <- sub_eq ?a, ?b; ?1 <- tactic012 ?0",
+   "tactic017: ?0 <- tactic005 ?a; ?1 <- tactic007 ?0",
+   "tactic018: ?0 <- mul_eq ?a, ?b; ?1 <- tactic015 ?0; ?2 <- tactic000 ?1",
+   "tactic019: ?0 <- tactic013 ?a; ?1 <- tactic000 ?0",
+   "tactic020: ?0 <- */_assoc_r ?a@*; ?1 <- tactic002 ?0, ?a",
+   "tactic021: ?0 <- div_eq ?a, ?b; ?1 <- tactic019 ?0",
+   "tactic022: ?0 <- *_comm ?a@*; ?1 <- tactic003 ?0; ?2 <- rewrite ?1, ?a@*",
+   "tactic023: ?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic024: ?0 <- */_assoc_l ?a@*; ?1 <- tactic002 ?0, ?a",
+   "tactic025: ?0 <- tactic023 ?a; ?1 <- tactic021 ?0, ?b",
+   "tactic026: ?0 <- tactic011 ?a, ?b; ?1 <- tactic018 ?0, ?c",
+   "tactic027: ?0 <- tactic011 ?a, ?b; ?1 <- tactic021 ?0, ?c",
+   "tactic028: ?0 <- tactic016 ?a, ?b; ?1 <- tactic021 ?0, ?c",
+   "tactic029: ?0 <- tactic016 ?a, ?b; ?1 <- tactic018 ?0, ?c",
+   "tactic030: ?0 <- tactic003 ?a; ?1 <- tactic004 ?0"
   ],
-  "hours_total": 5.057834303511513,
-  "posthoc": {}
+  "hours_total": 9.24132560412089,
+  "posthoc": {
+   "ckpt33-seeds0_100": {
+    "run": "/home/pandya/work/projects/peano/reproduction/runs/pilot_R2",
+    "checkpoint": "33.pt",
+    "tactics": "tactics-33.pkl",
+    "n_tactics": 31,
+    "seeds": [
+     0,
+     100
+    ],
+    "max_nodes": 1000,
+    "max_depth": 18,
+    "device": "cuda",
+    "domains": {
+     "subst-eval": {
+      "solved": 99,
+      "attempted": 100,
+      "seconds": 37.187774658203125,
+      "solved_nondegenerate": 99,
+      "attempted_nondegenerate": 100
+     },
+     "comb-like": {
+      "solved": 95,
+      "attempted": 100,
+      "seconds": 66.90916275978088,
+      "solved_nondegenerate": 95,
+      "attempted_nondegenerate": 100
+     },
+     "one-step-add-eq": {
+      "solved": 100,
+      "attempted": 100,
+      "seconds": 7.49115777015686,
+      "solved_nondegenerate": 82,
+      "attempted_nondegenerate": 82
+     },
+     "one-step-mul-eq": {
+      "solved": 100,
+      "attempted": 100,
+      "seconds": 6.5555055141448975,
+      "solved_nondegenerate": 70,
+      "attempted_nondegenerate": 70
+     },
+     "two-step-eq": {
+      "solved": 76,
+      "attempted": 100,
+      "seconds": 348.22272753715515,
+      "solved_nondegenerate": 76,
+      "attempted_nondegenerate": 100
+     }
+    }
+   }
+  }
+ },
+ "R4": {
+  "evals": [
+   {
+    "iteration": 0,
+    "checkpoint": "random-init",
+    "subst-eval": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 5,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 6,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 1,
+    "checkpoint": "0.pt",
+    "subst-eval": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 2,
+    "checkpoint": "1.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 6,
+     "attempted": 20,
+     "solved_nondegenerate": 6,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 3,
+    "checkpoint": "2.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 8,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 4,
+    "checkpoint": "3.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 8,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 5,
+    "checkpoint": "4.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 14,
+     "attempted": 20,
+     "solved_nondegenerate": 14,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 6,
+    "checkpoint": "5.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 15,
+     "attempted": 20,
+     "solved_nondegenerate": 15,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 7,
+    "checkpoint": "6.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 7,
+     "attempted": 20,
+     "solved_nondegenerate": 2,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 8,
+    "checkpoint": "7.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 10,
+     "attempted": 20,
+     "solved_nondegenerate": 1,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 9,
+    "checkpoint": "8.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 10,
+    "checkpoint": "9.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 11,
+    "checkpoint": "10.pt",
+    "subst-eval": {
+     "solved": 19,
+     "attempted": 20,
+     "solved_nondegenerate": 19,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 5,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 12,
+    "checkpoint": "11.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 8,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 12,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 13,
+    "checkpoint": "12.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 10,
+     "attempted": 20,
+     "solved_nondegenerate": 5,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 11,
+     "attempted": 20,
+     "solved_nondegenerate": 2,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 14,
+    "checkpoint": "13.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 9,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 1,
+     "attempted": 20,
+     "solved_nondegenerate": 1,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 15,
+    "checkpoint": "14.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 10,
+     "attempted": 20,
+     "solved_nondegenerate": 1,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 1,
+     "attempted": 20,
+     "solved_nondegenerate": 1,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 16,
+    "checkpoint": "15.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 12,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 0,
+     "attempted": 20,
+     "solved_nondegenerate": 0,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 17,
+    "checkpoint": "16.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 4,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 1,
+     "attempted": 20,
+     "solved_nondegenerate": 1,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 18,
+    "checkpoint": "17.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 12,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 19,
+    "checkpoint": "18.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 4,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 2,
+     "attempted": 20,
+     "solved_nondegenerate": 2,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 20,
+    "checkpoint": "19.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 14,
+     "attempted": 20,
+     "solved_nondegenerate": 5,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    }
+   },
+   {
+    "iteration": 21,
+    "checkpoint": "20.pt",
+    "subst-eval": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "comb-like": {
+     "solved": 20,
+     "attempted": 20,
+     "solved_nondegenerate": 20,
+     "attempted_nondegenerate": 20
+    },
+    "one-step-add-eq": {
+     "solved": 13,
+     "attempted": 20,
+     "solved_nondegenerate": 8,
+     "attempted_nondegenerate": 15
+    },
+    "one-step-mul-eq": {
+     "solved": 14,
+     "attempted": 20,
+     "solved_nondegenerate": 5,
+     "attempted_nondegenerate": 11
+    },
+    "two-step-eq": {
+     "solved": 3,
+     "attempted": 20,
+     "solved_nondegenerate": 3,
+     "attempted_nondegenerate": 20
+    }
+   }
+  ],
+  "checkpoints": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "train_attempted": 5500,
+  "train_solved": 4007,
+  "completed_iterations": 22,
+  "tactics": [
+   "tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic001: ?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic002: ?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic003: ?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0",
+   "tactic004: ?0 <- tactic002 ?a; ?1 <- rewrite ?0, ?b@*",
+   "tactic005: ?0 <- *_comm ?a@*; ?1 <- tactic004 ?0, ?a",
+   "tactic006: ?0 <- */_assoc_r ?a@*; ?1 <- tactic003 ?0, ?a",
+   "tactic007: ?0 <- tactic002 ?a; ?1 <- tactic001 ?0",
+   "tactic008: ?0 <- -+_assoc ?a@*; ?1 <- tactic003 ?0, ?a",
+   "tactic009: ?0 <- tactic006 ?a; ?1 <- tactic002 ?0",
+   "tactic010: ?0 <- tactic008 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic003 ?1, ?0",
+   "tactic011: ?0 <- sub_eq ?a, ?b; ?1 <- tactic010 ?0",
+   "tactic012: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0",
+   "tactic013: ?0 <- tactic012 ?a; ?1 <- tactic000 ?0",
+   "tactic014: ?0 <- div_eq ?a, ?b; ?1 <- tactic009 ?0; ?2 <- tactic000 ?1",
+   "tactic015: ?0 <- */_assoc_l ?a@*; ?1 <- tactic003 ?0, ?a",
+   "tactic016: ?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*",
+   "tactic017: ?0 <- tactic015 ?a; ?1 <- tactic002 ?0",
+   "tactic018: ?0 <- tactic001 ?a; ?1 <- tactic002 ?0",
+   "tactic019: ?0 <- tactic016 ?a; ?1 <- tactic014 ?0, ?b"
+  ],
+  "hours_total": 6.492686028016938,
+  "posthoc": {
+   "ckpt21-seeds0_100": {
+    "run": "/home/pandya/work/projects/peano/reproduction/runs/R4",
+    "checkpoint": "21.pt",
+    "tactics": "tactics-21.pkl",
+    "n_tactics": 20,
+    "seeds": [
+     0,
+     100
+    ],
+    "max_nodes": 1000,
+    "max_depth": 18,
+    "device": "cuda",
+    "domains": {
+     "subst-eval": {
+      "solved": 99,
+      "attempted": 100,
+      "memory_aborted": [],
+      "mem_growth_limit_mb": 2500.0,
+      "seconds": 41.51347517967224,
+      "solved_nondegenerate": 99,
+      "attempted_nondegenerate": 100
+     },
+     "comb-like": {
+      "solved": 95,
+      "attempted": 100,
+      "memory_aborted": [],
+      "mem_growth_limit_mb": 2500.0,
+      "seconds": 129.20880603790283,
+      "solved_nondegenerate": 95,
+      "attempted_nondegenerate": 100
+     },
+     "one-step-add-eq": {
+      "solved": 60,
+      "attempted": 100,
+      "memory_aborted": [
+       5,
+       12,
+       24,
+       27,
+       48,
+       52,
+       73,
+       83,
+       93
+      ],
+      "mem_growth_limit_mb": 2500.0,
+      "seconds": 915.1225368976593,
+      "solved_nondegenerate": 42,
+      "attempted_nondegenerate": 73
+     },
+     "one-step-mul-eq": {
+      "solved": 71,
+      "attempted": 100,
+      "memory_aborted": [
+       13,
+       44,
+       50,
+       71,
+       75,
+       76
+      ],
+      "mem_growth_limit_mb": 2500.0,
+      "seconds": 1016.4921221733093,
+      "solved_nondegenerate": 41,
+      "attempted_nondegenerate": 64
+     },
+     "two-step-eq": {
+      "solved": 22,
+      "attempted": 100,
+      "memory_aborted": [
+       4,
+       9,
+       10,
+       22,
+       27,
+       31,
+       33,
+       45,
+       56,
+       60,
+       76,
+       86,
+       90
+      ],
+      "mem_growth_limit_mb": 2500.0,
+      "seconds": 2172.2998831272125,
+      "solved_nondegenerate": 22,
+      "attempted_nondegenerate": 87
+     }
+    }
+   }
+  }
  }
 }

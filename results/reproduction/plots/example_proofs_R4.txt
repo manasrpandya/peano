@@ -1,0 +1,34 @@
+=== Substituting & evaluating (subst-eval) ===
+source: posthoc-eval/eval-episodes-subst-eval-ckpt21-seeds0_100.pkl
+problem: (= x (* (* 8 -1) (* 2 3)))
+  1. tactic013  (= x -48)    [args: equation]
+
+=== Combining like terms (comb-like) ===
+source: posthoc-eval/eval-episodes-comb-like-ckpt21-seeds0_100.pkl
+problem: (= answer (+ (- x -1) -1))
+  1. +-_assoc   (= (+ (- x -1) -1) (+ x (- -1 -1)))    [args: equation@type@2]
+  2. tactic003  (= answer (+ x 0))    [args: !step0, equation]
+  3. +0_id      (= (+ x 0) x)    [args: !step1@type@2]
+  4. rewrite    (= answer x)    [args: !step2, !step1@type@2]
+
+=== One-step +/- equations (one-step-add-eq) ===
+source: posthoc-eval/eval-episodes-one-step-add-eq-ckpt21-seeds0_100.pkl
+problem: (= (+ x 0) 2)
+  1. +0_id      (= (+ x 0) x)    [args: equation@type@1]
+  2. rewrite    (= x 2)    [args: !step0, equation@type@1]
+
+=== One-step ×/÷ equations (one-step-mul-eq) ===
+source: posthoc-eval/eval-episodes-one-step-mul-eq-ckpt21-seeds0_100.pkl
+problem: (= (/ x -1) 1)
+  1. mul_eq     (= (* (/ x -1) -1) (* 1 -1))    [args: equation, -1]
+  2. tactic015  (= (* x 1) (* 1 -1))    [args: !step0]
+  3. *1_id      (= (* x 1) x)    [args: !step1@type@1]
+  4. tactic003  (= x -1)    [args: !step2, !step1]
+
+=== Two-step equations (two-step-eq) ===
+source: posthoc-eval/eval-episodes-two-step-eq-ckpt21-seeds0_100.pkl
+problem: (= (+ (* x 1) 0) 2)
+  1. +0_id      (= (+ (* x 1) 0) (* x 1))    [args: equation@type@1]
+  2. rewrite    (= (* x 1) 2)    [args: !step0, equation@type@1]
+  3. *1_id      (= (* x 1) x)    [args: equation@type@1@1]
+  4. rewrite    (= x 2)    [args: !step2, !step1@type@1]

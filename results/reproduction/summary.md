@@ -14,10 +14,73 @@ In-loop evaluation at iteration *it* evaluates checkpoint *(it-1).pt* with tacti
 | 5 | 4.pt | 15 / 20 | 15 / 20 | 5 [0] / 5 [0] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
 | 6 | 5.pt | 17 / 20 | 20 / 20 | 5 [0] / 11 [6] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
 | 7 | 6.pt | 20 / 20 | 20 / 20 | 5 [0] / 11 [6] | 9 [0] / 9 [0] | 0 [0] / 0 [0] |
+| 8 | 7.pt | 15 / 20 | 20 / 20 | 5 [0] / 11 [6] | 9 [0] / 11 [2] | 0 [0] / 0 [0] |
+| 9 | 8.pt | 17 / 20 | 20 / 20 | 5 [0] / 15 [10] | 9 [0] / 13 [4] | 0 [0] / 0 [0] |
+| 10 | 9.pt | 16 / 20 | 20 / 20 | 5 [0] / 18 [13] | 9 [0] / 13 [4] | 0 [0] / 0 [0] |
+| 11 | 10.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 19 [10] | 0 [0] / 2 [2] |
+| 12 | 11.pt | 15 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 16 [7] | 0 [0] / 2 [2] |
+| 13 | 12.pt | 18 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 19 [10] | 0 [0] / 6 [6] |
+| 14 | 13.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 3 [3] |
+| 15 | 14.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 19 [10] | 0 [0] / 4 [4] |
+| 16 | 15.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 11 [11] |
+| 17 | 16.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 13 [13] |
+| 18 | 17.pt | 16 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 19 | 18.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 20 | 19.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 21 | 20.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 22 | 21.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 23 | 22.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 24 | 23.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 25 | 24.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 26 | 25.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 27 | 26.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 28 | 27.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 29 | 28.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 30 | 29.pt | 20 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 31 | 30.pt | 19 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 32 | 31.pt | 18 / 20 | 17 / 20 | 5 [0] / 20 [15] | 8 [0] / 20 [11] | 0 [0] / 15 [15] |
+| 33 | 32.pt | 17 / 20 | 20 / 20 | 5 [0] / 20 [15] | 9 [0] / 20 [11] | 0 [0] / 15 [15] |
 
-**pilot_R1**: 8 completed iterations (checkpoints 0..7), 655/2000 training problems solved, 5.1 h of logged iteration time, 0 tactics.
+## R4 (second-generation agent on the induced curriculum) vs R2, in-loop evaluation solved/20
 
-**pilot_R2**: 10 completed iterations (checkpoints 0..9), 910/2250 training problems solved, 5.1 h of logged iteration time, 10 tactics.
+| eval it | subst-eval R2 / R4 | comb-like R2 / R4 | one-step-add-eq R2 / R4 | one-step-mul-eq R2 / R4 | two-step-eq R2 / R4 |
+|---|---|---|---|---|---|
+| 0 | 5 / 5 | 3 / 3 | 5 / 5 | 6 / 6 | 0 / 0 |
+| 1 | 12 / 15 | 3 / 3 | 5 / 5 | 9 / 9 | 0 / 0 |
+| 2 | 20 / 20 | 5 / 6 | 5 / 5 | 8 / 9 | 0 / 0 |
+| 3 | 20 / 20 | 12 / 8 | 5 / 5 | 9 / 9 | 0 / 0 |
+| 4 | 20 / 20 | 19 / 8 | 5 / 5 | 9 / 9 | 0 / 0 |
+| 5 | 20 / 19 | 20 / 14 | 5 / 5 | 9 / 9 | 0 / 0 |
+| 6 | 20 / 20 | 20 / 15 | 11 / 5 | 9 / 9 | 0 / 0 |
+| 7 | 20 / 20 | 20 / 20 | 11 / 7 | 9 / 9 | 0 / 0 |
+| 8 | 20 / 20 | 20 / 20 | 11 / 5 | 11 / 10 | 0 / 0 |
+| 9 | 20 / 20 | 20 / 20 | 15 / 5 | 13 / 9 | 0 / 0 |
+| 10 | 20 / 19 | 20 / 20 | 18 / 5 | 13 / 9 | 0 / 0 |
+| 11 | 20 / 19 | 20 / 20 | 20 / 5 | 19 / 9 | 2 / 0 |
+| 12 | 20 / 20 | 20 / 20 | 20 / 8 | 16 / 12 | 2 / 0 |
+| 13 | 20 / 20 | 20 / 20 | 20 / 10 | 19 / 11 | 6 / 0 |
+| 14 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 9 | 3 / 1 |
+| 15 | 20 / 20 | 20 / 20 | 20 / 13 | 19 / 10 | 4 / 1 |
+| 16 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 12 | 11 / 0 |
+| 17 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 13 | 13 / 1 |
+| 18 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 12 | 15 / 3 |
+| 19 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 13 | 15 / 2 |
+| 20 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 14 | 15 / 3 |
+| 21 | 20 / 20 | 20 / 20 | 20 / 13 | 20 / 14 | 15 / 3 |
+
+**pilot_R1**: 34 completed iterations (checkpoints 0..33), 3513/8500 training problems solved, 21.9 h of logged iteration time, 0 tactics.
+
+Post-hoc evaluation ckpt33-seeds0_100 (checkpoint 33.pt, 0 tactics):
+
+| domain | solved | non-degenerate solved / attempted (aborted excluded) | aborted by memory guard | seconds |
+|---|---|---|---|---|
+| subst-eval | 89/100 | – | – | 297 |
+| comb-like | 95/100 | – | – | 309 |
+| one-step-add-eq | 18/100 | 0 / 82 | – | 931 |
+| one-step-mul-eq | 30/100 | 0 / 70 | – | 559 |
+| two-step-eq | 1/100 | 1 / 100 | – | 582 |
+
+**pilot_R2**: 34 completed iterations (checkpoints 0..33), 6047/8000 training problems solved, 9.2 h of logged iteration time, 31 tactics.
   - `tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*`
   - `tactic001: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0`
   - `tactic002: ?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0`
@@ -28,3 +91,66 @@ In-loop evaluation at iteration *it* evaluates checkpoint *(it-1).pt* with tacti
   - `tactic007: ?0 <- +0_id ?a@*; ?1 <- rewrite ?0, ?a@*`
   - `tactic008: ?0 <- -+_assoc ?a@*; ?1 <- tactic002 ?0, ?a`
   - `tactic009: ?0 <- tactic002 ?a, ?b; ?1 <- tactic003 ?0`
+  - `tactic010: ?0 <- tactic005 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic002 ?1, ?0`
+  - `tactic011: ?0 <- add_eq ?a, ?b; ?1 <- tactic010 ?0`
+  - `tactic012: ?0 <- tactic008 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic002 ?1, ?0`
+  - `tactic013: ?0 <- */_assoc_r ?a@*; ?1 <- tactic009 ?0, ?a`
+  - `tactic014: ?0 <- tactic008 ?a; ?1 <- tactic007 ?0`
+  - `tactic015: ?0 <- */_assoc_l ?a@*; ?1 <- tactic009 ?0, ?a`
+  - `tactic016: ?0 <- sub_eq ?a, ?b; ?1 <- tactic012 ?0`
+  - `tactic017: ?0 <- tactic005 ?a; ?1 <- tactic007 ?0`
+  - `tactic018: ?0 <- mul_eq ?a, ?b; ?1 <- tactic015 ?0; ?2 <- tactic000 ?1`
+  - `tactic019: ?0 <- tactic013 ?a; ?1 <- tactic000 ?0`
+  - `tactic020: ?0 <- */_assoc_r ?a@*; ?1 <- tactic002 ?0, ?a`
+  - `tactic021: ?0 <- div_eq ?a, ?b; ?1 <- tactic019 ?0`
+  - `tactic022: ?0 <- *_comm ?a@*; ?1 <- tactic003 ?0; ?2 <- rewrite ?1, ?a@*`
+  - `tactic023: ?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic024: ?0 <- */_assoc_l ?a@*; ?1 <- tactic002 ?0, ?a`
+  - `tactic025: ?0 <- tactic023 ?a; ?1 <- tactic021 ?0, ?b`
+  - `tactic026: ?0 <- tactic011 ?a, ?b; ?1 <- tactic018 ?0, ?c`
+  - `tactic027: ?0 <- tactic011 ?a, ?b; ?1 <- tactic021 ?0, ?c`
+  - `tactic028: ?0 <- tactic016 ?a, ?b; ?1 <- tactic021 ?0, ?c`
+  - `tactic029: ?0 <- tactic016 ?a, ?b; ?1 <- tactic018 ?0, ?c`
+  - `tactic030: ?0 <- tactic003 ?a; ?1 <- tactic004 ?0`
+
+Post-hoc evaluation ckpt33-seeds0_100 (checkpoint 33.pt, 31 tactics):
+
+| domain | solved | non-degenerate solved / attempted (aborted excluded) | aborted by memory guard | seconds |
+|---|---|---|---|---|
+| subst-eval | 99/100 | – | – | 37 |
+| comb-like | 95/100 | – | – | 67 |
+| one-step-add-eq | 100/100 | 82 / 82 | – | 7 |
+| one-step-mul-eq | 100/100 | 70 / 70 | – | 7 |
+| two-step-eq | 76/100 | 76 / 100 | – | 348 |
+
+**R4**: 22 completed iterations (checkpoints 0..21), 4007/5500 training problems solved, 6.5 h of logged iteration time, 20 tactics.
+  - `tactic000: ?0 <- eval ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic001: ?0 <- /1_id ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic002: ?0 <- *1_id ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic003: ?0 <- rewrite ?a, ?b@*; ?1 <- tactic000 ?0`
+  - `tactic004: ?0 <- tactic002 ?a; ?1 <- rewrite ?0, ?b@*`
+  - `tactic005: ?0 <- *_comm ?a@*; ?1 <- tactic004 ?0, ?a`
+  - `tactic006: ?0 <- */_assoc_r ?a@*; ?1 <- tactic003 ?0, ?a`
+  - `tactic007: ?0 <- tactic002 ?a; ?1 <- tactic001 ?0`
+  - `tactic008: ?0 <- -+_assoc ?a@*; ?1 <- tactic003 ?0, ?a`
+  - `tactic009: ?0 <- tactic006 ?a; ?1 <- tactic002 ?0`
+  - `tactic010: ?0 <- tactic008 ?a; ?1 <- +0_id ?0@*; ?2 <- tactic003 ?1, ?0`
+  - `tactic011: ?0 <- sub_eq ?a, ?b; ?1 <- tactic010 ?0`
+  - `tactic012: ?0 <- tactic000 ?a; ?1 <- tactic000 ?0`
+  - `tactic013: ?0 <- tactic012 ?a; ?1 <- tactic000 ?0`
+  - `tactic014: ?0 <- div_eq ?a, ?b; ?1 <- tactic009 ?0; ?2 <- tactic000 ?1`
+  - `tactic015: ?0 <- */_assoc_l ?a@*; ?1 <- tactic003 ?0, ?a`
+  - `tactic016: ?0 <- *_comm ?a@*; ?1 <- rewrite ?0, ?a@*`
+  - `tactic017: ?0 <- tactic015 ?a; ?1 <- tactic002 ?0`
+  - `tactic018: ?0 <- tactic001 ?a; ?1 <- tactic002 ?0`
+  - `tactic019: ?0 <- tactic016 ?a; ?1 <- tactic014 ?0, ?b`
+
+Post-hoc evaluation ckpt21-seeds0_100 (checkpoint 21.pt, 20 tactics):
+
+| domain | solved | non-degenerate solved / attempted (aborted excluded) | aborted by memory guard | seconds |
+|---|---|---|---|---|
+| subst-eval | 99/100 | – | 0 | 42 |
+| comb-like | 95/100 | – | 0 | 129 |
+| one-step-add-eq | 60/100 | 42 / 73 | 9 | 915 |
+| one-step-mul-eq | 71/100 | 41 / 64 | 6 | 1016 |
+| two-step-eq | 22/100 | 22 / 87 | 13 | 2172 |

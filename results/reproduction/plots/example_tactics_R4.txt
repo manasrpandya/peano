@@ -1,0 +1,101 @@
+# tactic000  (first added at iteration 1; 2 steps, 1 parameters)
+tactic000:
+?0 <- eval ?a@*
+?1 <- rewrite ?0, ?a@*
+
+# tactic001  (first added at iteration 1; 2 steps, 1 parameters)
+tactic001:
+?0 <- /1_id ?a@*
+?1 <- rewrite ?0, ?a@*
+
+# tactic002  (first added at iteration 1; 2 steps, 1 parameters)
+tactic002:
+?0 <- *1_id ?a@*
+?1 <- rewrite ?0, ?a@*
+
+# tactic003  (first added at iteration 5; 2 steps, 2 parameters)
+tactic003:
+?0 <- rewrite ?a, ?b@*
+?1 <- tactic000 ?0
+
+# tactic004  (first added at iteration 5; 2 steps, 2 parameters)
+tactic004:
+?0 <- tactic002 ?a
+?1 <- rewrite ?0, ?b@*
+
+# tactic005  (first added at iteration 6; 2 steps, 1 parameters)
+tactic005:
+?0 <- *_comm ?a@*
+?1 <- tactic004 ?0, ?a
+
+# tactic006  (first added at iteration 6; 2 steps, 1 parameters)
+tactic006:
+?0 <- */_assoc_r ?a@*
+?1 <- tactic003 ?0, ?a
+
+# tactic007  (first added at iteration 6; 2 steps, 1 parameters)
+tactic007:
+?0 <- tactic002 ?a
+?1 <- tactic001 ?0
+
+# tactic008  (first added at iteration 7; 2 steps, 1 parameters)
+tactic008:
+?0 <- -+_assoc ?a@*
+?1 <- tactic003 ?0, ?a
+
+# tactic009  (first added at iteration 8; 2 steps, 1 parameters)
+tactic009:
+?0 <- tactic006 ?a
+?1 <- tactic002 ?0
+
+# tactic010  (first added at iteration 13; 3 steps, 1 parameters)
+tactic010:
+?0 <- tactic008 ?a
+?1 <- +0_id ?0@*
+?2 <- tactic003 ?1, ?0
+
+# tactic011  (first added at iteration 13; 2 steps, 2 parameters)
+tactic011:
+?0 <- sub_eq ?a, ?b
+?1 <- tactic010 ?0
+
+# tactic012  (first added at iteration 15; 2 steps, 1 parameters)
+tactic012:
+?0 <- tactic000 ?a
+?1 <- tactic000 ?0
+
+# tactic013  (first added at iteration 15; 2 steps, 1 parameters)
+tactic013:
+?0 <- tactic012 ?a
+?1 <- tactic000 ?0
+
+# tactic014  (first added at iteration 16; 3 steps, 2 parameters)
+tactic014:
+?0 <- div_eq ?a, ?b
+?1 <- tactic009 ?0
+?2 <- tactic000 ?1
+
+# tactic015  (first added at iteration 18; 2 steps, 1 parameters)
+tactic015:
+?0 <- */_assoc_l ?a@*
+?1 <- tactic003 ?0, ?a
+
+# tactic016  (first added at iteration 20; 2 steps, 1 parameters)
+tactic016:
+?0 <- *_comm ?a@*
+?1 <- rewrite ?0, ?a@*
+
+# tactic017  (first added at iteration 21; 2 steps, 1 parameters)
+tactic017:
+?0 <- tactic015 ?a
+?1 <- tactic002 ?0
+
+# tactic018  (first added at iteration 21; 2 steps, 1 parameters)
+tactic018:
+?0 <- tactic001 ?a
+?1 <- tactic002 ?0
+
+# tactic019  (first added at iteration 21; 2 steps, 2 parameters)
+tactic019:
+?0 <- tactic016 ?a
+?1 <- tactic014 ?0, ?b

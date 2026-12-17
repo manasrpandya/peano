@@ -1,0 +1,42 @@
+tactic000: depends on {'tactic000'}
+tactic001: depends on {'tactic000', 'tactic001'}
+tactic002: depends on {'tactic000', 'tactic002'}
+tactic003: depends on {'tactic003'}
+tactic004: depends on {'tactic004'}
+tactic005: depends on {'tactic005', 'tactic000', 'tactic002'}
+tactic006: depends on {'tactic000', 'tactic006', 'tactic001'}
+tactic007: depends on {'tactic007'}
+tactic008: depends on {'tactic000', 'tactic008', 'tactic002'}
+tactic009: depends on {'tactic009', 'tactic003', 'tactic002', 'tactic000'}
+tactic010: depends on {'tactic005', 'tactic010', 'tactic002', 'tactic000'}
+tactic011: depends on {'tactic005', 'tactic010', 'tactic002', 'tactic000', 'tactic011'}
+tactic012: depends on {'tactic008', 'tactic002', 'tactic000', 'tactic012'}
+tactic013: depends on {'tactic009', 'tactic003', 'tactic002', 'tactic000', 'tactic013'}
+tactic014: depends on {'tactic008', 'tactic007', 'tactic002', 'tactic000', 'tactic014'}
+tactic015: depends on {'tactic015', 'tactic009', 'tactic003', 'tactic002', 'tactic000'}
+tactic016: depends on {'tactic002', 'tactic008', 'tactic016', 'tactic000', 'tactic012'}
+tactic017: depends on {'tactic005', 'tactic007', 'tactic002', 'tactic000', 'tactic017'}
+tactic018: depends on {'tactic015', 'tactic009', 'tactic003', 'tactic002', 'tactic018', 'tactic000'}
+tactic019: depends on {'tactic009', 'tactic003', 'tactic002', 'tactic000', 'tactic019', 'tactic013'}
+tactic020: depends on {'tactic000', 'tactic020', 'tactic002'}
+tactic021: depends on {'tactic009', 'tactic003', 'tactic019', 'tactic021', 'tactic002', 'tactic000', 'tactic013'}
+tactic022: depends on {'tactic022', 'tactic003'}
+tactic023: depends on {'tactic023'}
+tactic024: depends on {'tactic024', 'tactic000', 'tactic002'}
+tactic025: depends on {'tactic009', 'tactic023', 'tactic003', 'tactic025', 'tactic019', 'tactic021', 'tactic002', 'tactic000', 'tactic013'}
+tactic026: depends on {'tactic015', 'tactic005', 'tactic009', 'tactic003', 'tactic010', 'tactic018', 'tactic011', 'tactic026', 'tactic002', 'tactic000'}
+tactic027: depends on {'tactic005', 'tactic009', 'tactic003', 'tactic010', 'tactic011', 'tactic019', 'tactic000', 'tactic021', 'tactic002', 'tactic027', 'tactic013'}
+tactic028: depends on {'tactic016', 'tactic009', 'tactic003', 'tactic012', 'tactic019', 'tactic028', 'tactic008', 'tactic021', 'tactic002', 'tactic000', 'tactic013'}
+tactic029: depends on {'tactic015', 'tactic016', 'tactic009', 'tactic003', 'tactic018', 'tactic012', 'tactic029', 'tactic008', 'tactic002', 'tactic000'}
+tactic030: depends on {'tactic004', 'tactic003', 'tactic030'}
+43 distinct episode dependencies.
+  0%|          | 0/100 [00:00<?, ?it/s] 18%|█▊        | 18/100 [00:00<00:00, 172.22it/s] 36%|███▌      | 36/100 [00:00<00:00, 165.95it/s] 53%|█████▎    | 53/100 [00:00<00:00, 165.79it/s] 70%|███████   | 70/100 [00:00<00:00, 166.05it/s] 87%|████████▋ | 87/100 [00:00<00:00, 166.09it/s]100%|██████████| 100/100 [00:00<00:00, 167.23it/s]
+  0%|          | 0/100 [00:00<?, ?it/s] 24%|██▍       | 24/100 [00:00<00:00, 239.54it/s] 49%|████▉     | 49/100 [00:00<00:00, 241.90it/s] 74%|███████▍  | 74/100 [00:00<00:00, 242.87it/s] 99%|█████████▉| 99/100 [00:00<00:00, 242.60it/s]100%|██████████| 100/100 [00:00<00:00, 242.19it/s]
+The induced curriculum has 6047 elements.
+The induced curriculum has 9 sections
+The maximum number of inversions would be 14331667
+99% CI for induced: 4750664.060472 @ (np.float64(4236344.55), np.float64(5314455.42))
+99% CI for baseline: 7173525.0344239995 @ (np.float64(7154868.7), np.float64(7191199.84))
+Wrote /home/pandya/work/projects/peano/results/r3/induced-section-0.pkl with 2164 problems.
+Wrote /home/pandya/work/projects/peano/results/r3/induced-section-1.pkl with 2388 problems.
+Wrote /home/pandya/work/projects/peano/results/r3/induced-section-2.pkl with 1495 problems.
