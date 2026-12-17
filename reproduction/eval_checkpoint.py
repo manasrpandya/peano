@@ -27,7 +27,9 @@ sys.path.insert(0, os.path.join(HERE, '..', 'learning'))
 
 import torch  # noqa: E402
 from domain import make_domain  # noqa: E402
-from search import run_search_on_batch  # noqa: E402
+from search import run_search_on_batch, SearcherAgent  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, '..', 'research'))
+from memguard import MemGuard, MemoryLimitExceeded, release  # noqa: E402
 
 DOMAINS = ['subst-eval', 'comb-like', 'one-step-add-eq', 'one-step-mul-eq', 'two-step-eq']
 
@@ -41,6 +43,10 @@ def main():
     ap.add_argument('--domains', nargs='*', default=DOMAINS)
     ap.add_argument('--max-nodes', type=int, default=1000)
     ap.add_argument('--max-depth', type=int, default=18)
+    ap.add_argument('--mem-limit-mb', type=float, default=None,
+                    help='abort a single problem whose search grows RSS by more than this; counted as unsolved '
+                         'and listed as memory_aborted (see research/memguard.py)')
+    ap.add_argument('--tag', default='', help='suffix for output file names')
     args = ap.parse_args()
 
     k = args.checkpoint
@@ -60,15 +66,36 @@ def main():
 
     for d in args.domains:
         t0 = time.time()
-        r = run_search_on_batch(make_domain(d, tactics), range(a, b), m, 'policy-beam-search',
-                                args.max_nodes, args.max_depth, epsilon=0,
-                                output_path=os.path.join(out_dir, f'eval-episodes-{d}-ckpt{k}-seeds{a}_{b}.pkl'),
-                                debug=False)
-        summary['domains'][d] = {'solved': r.successes(), 'attempted': len(r.episodes),
-                                 'seconds': time.time() - t0}
+        out_pkl = os.path.join(out_dir, f'eval-episodes-{d}-ckpt{k}-seeds{a}_{b}{args.tag}.pkl')
+        if args.mem_limit_mb is None:
+            r = run_search_on_batch(make_domain(d, tactics), range(a, b), m, 'policy-beam-search',
+                                    args.max_nodes, args.max_depth, epsilon=0,
+                                    output_path=out_pkl, debug=False)
+            summary['domains'][d] = {'solved': r.successes(), 'attempted': len(r.episodes),
+                                     'seconds': time.time() - t0}
+        else:
+            dom = make_domain(d, tactics)
+            agent = SearcherAgent(dom, m, args.max_nodes, args.max_depth, 0, 'policy-beam-search')
+            episodes, aborted = [], []
+            for seed in range(a, b):
+                g = MemGuard(args.mem_limit_mb)
+                try:
+                    with g:
+                        episodes.extend(agent.run_batch([seed]).episodes)
+                except (MemoryLimitExceeded, KeyboardInterrupt):
+                    if not g.tripped:
+                        raise
+                    aborted.append(seed)
+                    print('memory_aborted seed', seed, flush=True)
+                release()
+            with open(out_pkl, 'wb') as f:
+                pickle.dump(episodes, f)
+            summary['domains'][d] = {'solved': sum(e.success for e in episodes), 'attempted': b - a,
+                                     'memory_aborted': aborted, 'mem_growth_limit_mb': args.mem_limit_mb,
+                                     'seconds': time.time() - t0}
         print(d, summary['domains'][d], flush=True)
 
-    with open(os.path.join(out_dir, f'summary-ckpt{k}-seeds{a}_{b}.json'), 'w') as f:
+    with open(os.path.join(out_dir, f'summary-ckpt{k}-seeds{a}_{b}{args.tag}.json'), 'w') as f:
         json.dump(summary, f, indent=1)
 
 

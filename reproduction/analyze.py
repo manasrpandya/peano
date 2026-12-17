@@ -35,8 +35,8 @@ DOMAIN_TITLES = {
     'one-step-mul-eq': 'One-step ×/÷ equations',
     'two-step-eq': 'Two-step equations',
 }
-COLORS = {'R1': '#257de0', 'R2': '#f47230'}       # categorical slots 1, 2 (validated palette)
-LABELS = {'R1': 'R1: bare ConPoLe (no tactics)', 'R2': 'R2: ConPoLe + tactic induction'}
+COLORS = {'R1': '#257de0', 'R2': '#f47230', 'R4': '#00b894'}       # categorical slots 1-3 (validated palette)
+LABELS = {'R1': 'R1: bare ConPoLe (no tactics)', 'R2': 'R2: ConPoLe + tactic induction', 'R4': 'R4: 2nd-generation agent, induced curriculum'}
 TEXT, TEXT2, GRID = '#191919', '#666666', '#e6e6e6'
 
 plt.rcParams.update({
@@ -88,7 +88,10 @@ def load_run(path, eval_seeds=None):
         run['posthoc'][(k, a, b)] = s
         if eval_seeds is None or (a, b) == tuple(eval_seeds):
             for d, r in s['domains'].items():
-                if not any(x[0] == k + 1 for x in run['curve'][d]):
+                # a post-hoc evaluation of the same checkpoint on more problems replaces the in-loop point
+                same = [x for x in run['curve'][d] if x[0] == k + 1]
+                if not same or (same[0][3] == 'in-loop' and same[0][2] < r['attempted']):
+                    run['curve'][d] = [x for x in run['curve'][d] if x[0] != k + 1]
                     run['curve'][d].append((k + 1, r['solved'], r['attempted'], 'post-hoc'))
                     run['curve'][d].sort()
     run['checkpoints'] = sorted(int(os.path.basename(p)[:-3])
@@ -141,9 +144,9 @@ def plot_learning_curves(runs, out):
          for name, r in runs.items()}
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc='upper center', ncol=2, bbox_to_anchor=(0.5, 1.08))
-    fig.text(0.5, -0.06, 'Preliminary reduced-budget reproduction (OUR measurements). '
-             f'Each point = held-out problems per domain (n={max(n.values(), default=0)}, seeds fixed); '
-             'shaded = 95% Wilson interval; ◇ = explicit post-hoc evaluation of the final checkpoint.',
+    fig.text(0.5, -0.06, 'Reduced-budget reproduction (OUR measurements, one training seed per agent). '
+             'Lines: in-loop evaluation on 20 fixed held-out problems per section; '
+             '◇: post-hoc evaluation of the final checkpoint on 100 problems per section; shaded: 95% Wilson interval.',
              ha='center', fontsize=8, color=TEXT2)
     fig.savefig(out)
     plt.close(fig)

@@ -42,6 +42,7 @@ import torch  # noqa: E402
 import domain as D  # noqa: E402
 from domain import make_domain, parse_sexp, randomize_atoms, format_sexp  # noqa: E402
 from policy import RandomPolicy  # noqa: E402
+from memguard import MemGuard, MemoryLimitExceeded, release  # noqa: E402
 
 RUNS = os.path.join(HERE, '..', 'reproduction', 'runs')
 
@@ -140,14 +141,26 @@ def evaluate(a):
         m.eval()
         tp = os.path.join(run, f'tactics-{k}.pkl')
         tac = pickle.load(open(tp, 'rb')) if os.path.exists(tp) else []
-        for fam in FAMILIES:
+        for fam in (a.families or FAMILIES):
             d = make_domain(fam, tac)
             for seed in range(a.n):
                 t0 = time.time()
-                ep = beam(m, d.generate_derivation(seed), 1000, 18, seed)
+                if a.mem_limit_mb is None:
+                    ep = beam(m, d.generate_derivation(seed), 1000, 18, seed)
+                else:
+                    g = MemGuard(a.mem_limit_mb)
+                    ep = None
+                    try:
+                        with g:
+                            ep = beam(m, d.generate_derivation(seed), 1000, 18, seed)
+                    except (MemoryLimitExceeded, KeyboardInterrupt):
+                        if not g.tripped:
+                            raise
+                    release()
                 rows.append({'agent': name, 'checkpoint': f'{run}/{k}.pt', 'family': fam, 'seed': seed,
-                             'success': bool(ep.success), 'seconds': time.time() - t0,
-                             'steps': (len(ep.actions) // 2) if ep.success else None})
+                             'success': bool(ep is not None and ep.success), 'seconds': time.time() - t0,
+                             'memory_aborted': ep is None,
+                             'steps': (len(ep.actions) // 2) if (ep is not None and ep.success) else None})
             sub = [r for r in rows if r['agent'] == name and r['family'] == fam]
             print(name, fam, sum(r['success'] for r in sub), '/', len(sub), flush=True)
             json.dump(rows, open(path, 'w'), indent=1)
@@ -163,6 +176,7 @@ if __name__ == '__main__':
     ap.add_argument('--families', nargs='*', default=None)
     ap.add_argument('--suffix', default='')
     ap.add_argument('--skip-overlap', action='store_true')
+    ap.add_argument('--mem-limit-mb', type=float, default=None, help='per-problem RSS growth limit (research/memguard.py)')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     check(a) if a.cmd == 'check' else evaluate(a)

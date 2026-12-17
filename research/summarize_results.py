@@ -165,8 +165,10 @@ if _sf:
         for r in json.load(open(f)):
             if (r['family'], r['seed']) not in _seen:
                 _seen.add((r['family'], r['seed'])); sol.append(r)
-    ag = os.path.join(R, 'generalization', 'agents.json')
-    ag = json.load(open(ag)) if os.path.exists(ag) else []
+    ag = []
+    for f in sorted(_glob.glob(os.path.join(R, 'generalization', 'agents*.json')) +
+                    _glob.glob(os.path.join(R, 'generalization', 'agents_*', 'agents.json'))):
+        ag += json.load(open(f))
     agents = sorted({r['agent'] for r in ag})
     md.append('\n## Generalization benchmark (unseen structures)\n')
     hdr = ['family', 'example', 'overlap with seen problems', 'random policy, 20k nodes ×3 restarts'] + \
@@ -179,7 +181,8 @@ if _sf:
         cells = []
         for a in agents:
             x = [r for r in ag if r['agent'] == a and r['family'] == fam]
-            cells.append(f"{sum(r['success'] for r in x)}/{len(x)}")
+            nab = sum(bool(r.get('memory_aborted')) for r in x)
+            cells.append(f"{sum(r['success'] for r in x)}/{len(x)}" + (f" ({nab} aborted)" if nab else ''))
         solved_any = {r['seed'] for r in s if r['random_large_solved']} | \
             {r['seed'] for r in ag if r['family'] == fam and r['success']}
         md.append(f"| {fam} | `{s[0]['problem']}` | {sum(bool(r['overlaps_seen']) for r in s)} | "

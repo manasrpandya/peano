@@ -46,7 +46,7 @@ def key(ts):
     return [(t.steps) for t in ts]
 
 
-def replay(run, out):
+def replay(run, out, fname='replay_R2.json'):
     'Part A.'
     res = []
     k = 1
@@ -91,7 +91,7 @@ def replay(run, out):
                     'replayed_tactics': replay_tactics, 'matches_run': run_tactics == replay_tactics})
         print('replay it', k, 'matches run:', run_tactics == replay_tactics, calls[0]['n_slices'], 'slices', flush=True)
         k += 1
-    json.dump(res, open(os.path.join(out, 'replay_R2.json'), 'w'), indent=1)
+    json.dump(res, open(os.path.join(out, fname), 'w'), indent=1)
     return res
 
 
@@ -172,6 +172,7 @@ if __name__ == '__main__':
     ap.add_argument('--out', required=True)
     ap.add_argument('--sizes', type=int, nargs='*', default=[250, 500, 1000, 2000, 4000, 7000, 10000])
     ap.add_argument('--repeats', type=int, default=3)
+    ap.add_argument('--replay-fname', default='replay_R2.json')
     ap.add_argument('--skip-upstream-above', type=int, default=10**9)
     ap.add_argument('--no-replay', action='store_true')
     ap.add_argument('--impls', nargs='*', default=['grouped', 'upstream', 'grouped_dedup'])
@@ -179,5 +180,5 @@ if __name__ == '__main__':
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     if not a.no_replay:
-        replay(os.path.join(RUNS, 'pilot_R2'), a.out)
+        replay(os.path.join(RUNS, 'pilot_R2'), a.out, a.replay_fname)
     scaling(a.out, a.sizes, a.repeats, a.skip_upstream_above, a.impls, a.fname)

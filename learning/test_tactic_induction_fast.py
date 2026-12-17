@@ -18,7 +18,7 @@ from tactics import Tactic, Step
 import tactic_induction_fast as F
 
 RUNS = os.path.join(os.path.dirname(__file__), '..', 'reproduction', 'runs')
-EPISODE_FILES = sorted(glob.glob(os.path.join(RUNS, 'pilot_R*', 'episodes-*.pkl')))
+EPISODE_FILES = sorted(glob.glob(os.path.join(RUNS, 'pilot_R*', 'episodes-[0-3].pkl')))  # full runs: see research/bench_induction.py replay
 
 
 def upstream(*args, **kw):
