@@ -14,16 +14,26 @@ proof abstractions found by anti-unifying slices of its own solutions).
 
 | Part | Where | Summary |
 |---|---|---|
-| Compatibility fixes | commit `bd8dd7d`, `reproduction/patches/01-*` | PyTorch ≥ 2.6 checkpoint loading, single-GPU device bug, a resume bug that skipped search after restarting from a checkpoint |
-| Reproduction infrastructure | commit `b0ec8f8`, `reproduction/` | instrumentation (`metrics.jsonl`), optional seeding so matched runs see identical problems, post-hoc evaluation, analysis, cloud runners |
+| Compatibility fixes | commits `676fd53`, `76b2ed7`, `reproduction/patches/01-*`, `03-*` | PyTorch ≥ 2.6 checkpoint loading, single-GPU device bug, a resume bug that skipped search after restarting from a checkpoint, curriculum script covering only 3 of 5 sections |
+| Reproduction infrastructure | commits `551b7ac`, `ac7a2be`, `reproduction/` | instrumentation (`metrics.jsonl`), optional seeding so matched runs see identical problems, post-hoc evaluation, analysis, cloud runners |
 | **C1: exact fast tactic induction** | `learning/tactic_induction_fast.py`, tests in `learning/test_tactic_induction_fast.py` | drop-in replacement for `induce_tactics` with **identical output** (selection, scores, order). Signature grouping plus order-preserving deduplication of identical slices: ≈270× faster and ≈500× less memory at 4,000 slices |
 | C2: compute-aware tactic selection | `research/tactic_costs.py`, `research/tactic_search_ablation.py` | measured the execution cost and branching of candidate tactics. Negative result: compression already selects the most useful tactic |
 | C3: multi-positive contrastive learning | `research/offline_policy.py` | matched-compute offline experiment with a data-vs-loss control and an augmentation ablation. Null result |
-| Generalization benchmark | `research/generalization.py` | unseen problem structures, with a solvability check that separates environment limits from policy failures |
-| Results | [`results/README.md`](results/README.md) | analysis; every table is generated from raw files |
+| Generalization benchmark | `research/generalization.py` | unseen problem structures, with a solvability check that separates environment limits from policy failures. Agents transfer to larger numbers and deeper nesting, not to reordered equations |
+| Memory guard | `research/memguard.py` | the released tactic execution can grow to ≈9.5 GB on some problems; opt-in per-problem guard for evaluation |
+| Results | [`results/README.md`](results/README.md), [`FINAL_HANDOFF.md`](FINAL_HANDOFF.md) | analysis and summary; every table is generated from raw files |
 
 Reproduction scope and deviations from the paper and upstream configuration are documented in
 [`REPRODUCTION.md`](REPRODUCTION.md). It is a **reduced-budget, single-seed reproduction**, not a full one.
+
+**Headline results** (details in [`FINAL_HANDOFF.md`](FINAL_HANDOFF.md)):
+- Tactic induction is what unlocks equations: at checkpoint 33, R2 (with tactics) solves 100/100
+  one-step and 76/100 two-step equations; R1 (without) only degenerate ones (`x+0=k`): 18/100 and
+  30/100 one-step, 1/100 two-step (`x·1+0=2`).
+- The curriculum reconstructed from tactic dependencies is closer to the Khan Academy order than
+  random (33% vs 50% of maximal inversions; 99% CIs disjoint). Reproduced.
+- A second-generation agent trained on that curriculum did **not** learn faster (not reproduced).
+- C1: ≈270× faster, ≈500× less memory at 4,000 slices, identical output; C2 negative; C3 null.
 
 ## Setup
 

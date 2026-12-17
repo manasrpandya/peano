@@ -49,3 +49,27 @@ Read with: results/README.md, REPRODUCTION.md, results/RESULTS_TABLES.md, result
    NOT done; Fig.6 probability statistic), then write FINAL_HANDOFF.md (Phase 9: paper summary, what reproduced,
    contributions, formulas, plots, limitations, likely professor Q&A, resume bullets backed by results).
 8. Commit (no-reply identity) and push to the fork.
+
+## Update 2026-12-17 ~00:45
+- Offline policy seeds 5-9 DONE (10 seeds/condition): single/R2 65.0±1.4 (still highest), multi/R2 63.8±3.5,
+  single/R2+R1x 62.4±3.5, multi/R2+R1x 62.1±2.9, single_noaug 61.3±10.0.
+- R2 STOPPED manually 00:37: a searcher in iteration 34 grew to 9.7 GB RSS (system avail 0.4 GB). Final R2 = 33.pt
+  (in-loop evals: all one-step 20/20, two-step 15/20 from it 17 on). R1 continues (14 ckpts at 00:37).
+  => K = min(R1 last, 33).
+- R3 DONE on R2 tactics-33/episodes-33 -> results/r3/ (curriculum_stdout.txt, inversions.png, induced-section-*.pkl):
+  induced 4.75M inversions (99% CI 4.24-5.31M) vs random 7.17M (7.15-7.19M), max 14.33M; 9 layers -> 3 sections.
+- R4 RUNNING (reproduction/runs/R4) in systemd user scope peano-R4b (MemoryMax=5G), same config as R2 but
+  train_domains = 3 induced sections, passing_grade 0.9. Stop timer peano-R4-stop.timer at 15:30.
+  Caveat: trainer resets curriculum_steps to 0 on resume -> do not resume R4.
+- R4 OOM-killed by its 5G guard at 07:10 Dec 17 during eval of it 22; final R4 = 21.pt (22 ckpts). Not resumed. R1 unaffected (25.pt at 07:56).
+- 09:20 resume after suspend: R1 alive; old sleep-based stop replaced by systemd timer peano-R1-stop.timer (15:30, wall clock).
+- R2 33.pt post-hoc eval (100 seeds, no guard needed): see reproduction/runs/pilot_R2/posthoc-eval/summary-ckpt33-seeds0_100.json
+  (one-step add/mul 100/100, two-step 76/100).
+- MEMORY BLOW-UP ROOT CAUSE: tactics.py Tactic._run_trace enumerates all traces of nested tactics (universe clone per
+  trace) -> some problems reach ~9.5 GB (R4 21.pt one-step-add-eq seed 5 reproduces it). earlyoom killed the first R4
+  eval + generalization eval at 09:34. Added research/memguard.py (per-problem RSS-growth guard; aborted problem =
+  unsolved, listed as memory_aborted) and opt-in --mem-limit-mb to eval_checkpoint.py (+ --tag) and generalization.py.
+  Final evals with tactics use --mem-limit-mb 2500. R4 eval + gen(R2:33, R4:21) rerunning with guard ->
+  results/generalization/agents_R2_R4/agents.json.
+- R4 (in-loop 20-seed) did NOT learn the last sections earlier than R2 (it 21: add 13, mul 14, two 3 vs R2 20/20/15).
+  Curriculum advanced only once (05:19, it ~14).

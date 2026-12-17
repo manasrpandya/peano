@@ -4,9 +4,10 @@ Course project reproduction of Poesia & Goodman, *Peano: Learning Formal Mathema
 (arXiv 2211.15864). Upstream: https://github.com/gpoesia/peano at commit
 `103c7d15aaced1a12f3d4125cb0751ff1e847390` (the README states the repo is frozen at the paper version).
 
-**Status (2026-12-09): preliminary, reduced-budget reproduction of R1 and R2 in progress.
-No full reproduction has been performed yet.** Results live in `reproduction/results/` and
-`progress_video/`; every number there is produced by `reproduction/analyze.py` from raw run files.
+**Status (2026-12-17): reduced-budget, single-seed reproduction finished (R1, R2 to checkpoint 33;
+R3; R4 to checkpoint 21). This is not a full reproduction** (one seed per agent, 250 problems per
+iteration, 34 iterations). Final results: `results/` (see `results/README.md`); the Dec 9 progress
+material is kept unchanged in `progress_video/` and `reproduction/results/`.
 
 ## 1. Environment
 
@@ -97,10 +98,11 @@ searches per iteration × ≈4.5 s ≈ 30–55 min/iteration while most problems
 
 | ID | Experiment | Paper reference | Status |
 |---|---|---|---|
-| R1 | Bare ConPoLe agent on the 5-section mixture, success per section over iterations | Fig. 2(a), §6.1 | preliminary pilot running |
-| R2 | ConPoLe + tactic induction | Fig. 2(b), §7.2 | preliminary pilot running |
-| R3 | Tactic dependency graph → induced curriculum; inversions vs Khan Academy order vs random orderings (99% bootstrap CIs) | §8, Fig. 7 | script fixed (patch 03); needs a finished R2 run |
-| R4 | Second-generation agent trained on the reconstructed curriculum (3 sections, advance at 90%) | Fig. 2(c), §8.1 | needs R3 outputs (`load(...)` domains) |
+| R1 | Bare ConPoLe agent on the 5-section mixture, success per section over iterations | Fig. 2(a), §6.1 | done at reduced budget (34 iterations, 1 seed); reproduced |
+| R2 | ConPoLe + tactic induction | Fig. 2(b), §7.2 | done at reduced budget (34 iterations, 1 seed); reproduced qualitatively |
+| R3 | Tactic dependency graph → induced curriculum; inversions vs Khan Academy order vs random orderings (99% bootstrap CIs) | §8, Fig. 7 | done on R2 checkpoint 33 (`results/r3/`); reproduced |
+| R4 | Second-generation agent trained on the reconstructed curriculum (3 sections, advance at 90%) | Fig. 2(c), §8.1 | done to checkpoint 21 (killed by memory guard), 1 seed; not reproduced |
+| Fig. 6 | Random-policy probability of found solutions | §3, Fig. 6 | `results/solution_probability/`; direction reproduced, not numerically comparable |
 
 ### R3 / R4 commands (prepared; verified end-to-end on smoke-test data only)
 
@@ -157,7 +159,16 @@ restore RNG states (Adam state is re-created at every `fit` by design, so nothin
 
 ## 5. Results
 
-See `reproduction/results/pilot/` (generated) and `progress_video/results_summary.md`.
+Final: `results/README.md` §2, `results/reproduction/summary.md`, `FINAL_HANDOFF.md` §2.
+Historical (progress video, checkpoint 2): `progress_video/results_summary.md`.
+
+Final run facts: R1 and R2 stopped at checkpoint 33 (R2: a searcher in iteration 34 grew to 9.7 GB
+and was stopped; R1 stopped manually at the same checkpoint for a matched comparison). R4 used the
+same configuration with `train_domains` = the three `results/r3/induced-section-*.pkl` sections
+(Hydra needs them quoted: `"trainer.train_domains=['load(<abs>/induced-section-0.pkl)',...]"`),
+ran inside a `systemd-run --user --scope -p MemoryMax=5G` memory guard and was killed by it during
+iteration 22 (last checkpoint 21). Post-hoc evaluations: `reproduction/eval_checkpoint.py
+--seeds 0 100` (R4 and generalization with `--mem-limit-mb 2500`).
 Original-paper results are qualitative (paper §6.1, §7.2): the bare agent eventually solves the
 first two sections but stagnates on the three equation sections; with tactic induction the agent
 eventually solves all five. These are the paper's claims, **not** our measurements.
@@ -169,3 +180,9 @@ eventually solves all five. These are the paper's claims, **not** our measuremen
 * `config/analysis.yaml`, `config/curriculum.yaml` contain hard-coded `/mnt/fs5/...` paths.
 * Rust unit tests do not compile (see §1).
 * Embedding depends on batch padding (see ARCHITECTURE.md §4) — original behaviour, kept.
+* Memory blow-up in tactic execution: `Tactic._run_trace` (tactics.py) enumerates all traces of
+  nested tactics, cloning the universe for each; some problems reach ≈9.5 GB RSS (reproducible:
+  R4 checkpoint 21, one-step-add-eq seed 5). Not changed (it is the method's semantics);
+  evaluation uses the opt-in guard `research/memguard.py`.
+* On resume, the trainer restarts `curriculum_steps` at 0, so a curriculum run (R4) cannot be
+  resumed faithfully.
