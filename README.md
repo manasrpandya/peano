@@ -14,8 +14,8 @@ proof abstractions found by anti-unifying slices of its own solutions).
 
 | Part | Where | Summary |
 |---|---|---|
-| Compatibility fixes | commits `676fd53`, `76b2ed7`, `reproduction/patches/01-*`, `03-*` | PyTorch ≥ 2.6 checkpoint loading, single-GPU device bug, a resume bug that skipped search after restarting from a checkpoint, curriculum script covering only 3 of 5 sections |
-| Reproduction infrastructure | commits `551b7ac`, `ac7a2be`, `reproduction/` | instrumentation (`metrics.jsonl`), optional seeding so matched runs see identical problems, post-hoc evaluation, analysis, cloud runners |
+| Compatibility fixes | commits `9c9413f`, `fa321a0`, `reproduction/patches/01-*`, `03-*` | PyTorch ≥ 2.6 checkpoint loading, single-GPU device bug, a resume bug that skipped search after restarting from a checkpoint, curriculum script covering only 3 of 5 sections |
+| Reproduction infrastructure | commits `9b8f138`, `1d8392c`, `reproduction/` | instrumentation (`metrics.jsonl`), optional seeding so matched runs see identical problems, post-hoc evaluation, analysis, cloud runners |
 | **C1: exact fast tactic induction** | `learning/tactic_induction_fast.py`, tests in `learning/test_tactic_induction_fast.py` | drop-in replacement for `induce_tactics` with **identical output** (selection, scores, order). Signature grouping plus order-preserving deduplication of identical slices: ≈270× faster and ≈500× less memory at 4,000 slices |
 | C2: compute-aware tactic selection | `research/tactic_costs.py`, `research/tactic_search_ablation.py` | measured the execution cost and branching of candidate tactics. Negative result: compression already selects the most useful tactic |
 | C3: multi-positive contrastive learning | `research/offline_policy.py` | matched-compute offline experiment with a data-vs-loss control and an augmentation ablation. Null result |
